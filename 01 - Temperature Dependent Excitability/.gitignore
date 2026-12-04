@@ -1,0 +1,4 @@
+Temperature_Dependent_Excitability_Output/
+Results/simulation_trajectories.npz
+__pycache__/
+.ipynb_checkpoints/

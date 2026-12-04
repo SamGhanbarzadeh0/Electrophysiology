@@ -1,0 +1,5 @@
+temperature_C,lesion,primary_pass,fine_pass,reference_pass,distal_peak_primary_mV,distal_peak_fine_mV
+27.0,False,True,True,True,6.559121138834623,6.731599933483822
+27.0,True,True,True,True,6.555869314681876,6.729727189662934
+28.0,False,True,True,True,3.4826022740890137,3.689288487640191
+28.0,True,False,False,False,-64.99619122254141,-64.99584349600941

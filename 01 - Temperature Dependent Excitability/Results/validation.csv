@@ -1,0 +1,63 @@
+test,passed,detail
+"Threshold bracket 6.3 C, 100 ms, -20 mV",True,0.00048828125
+"Threshold bracket 6.3 C, 100 ms, 0 mV",True,0.001220703125
+"Threshold bracket 6.3 C, 0.2 ms, -20 mV",True,0.001220703125
+"Threshold bracket 27 C, 100 ms, -20 mV",True,0.00048828125
+"Threshold bracket 27 C, 100 ms, 0 mV",True,0.001220703125
+"Threshold bracket 27 C, 0.2 ms, -20 mV",True,0.001220703125
+"Threshold bracket 32 C, 100 ms, -20 mV",True,0.00048828125
+"Threshold bracket 32 C, 100 ms, 0 mV",True,0.001220703125
+"Threshold bracket 32 C, 0.2 ms, -20 mV",True,0.001220703125
+"Threshold bracket 37 C, 100 ms, -20 mV",True,0.00048828125
+"Threshold bracket 37 C, 100 ms, 0 mV",True,0.001220703125
+"Threshold bracket 37 C, 0.2 ms, -20 mV",True,0.001220703125
+"Threshold bracket 42 C, 100 ms, -20 mV",True,0.00048828125
+"Threshold bracket 42 C, 100 ms, 0 mV",True,0.001220703125
+"Threshold bracket 42 C, 0.2 ms, -20 mV",True,0.001220703125
+Single pulse response 6.3 C,True,1
+Single pulse response 27 C,True,1
+Single pulse response 32 C,True,1
+Single pulse response 37 C,True,1
+Single pulse response 42 C,True,1
+Reference equilibrium,True,-64.99972243373458
+Removable singularities,True,
+Cable diffusion stability,True,0.23999999999999994
+Finite trajectories 6.3 C,True,
+Gate bounds 6.3 C,True,
+Finite trajectories 27 C,True,
+Gate bounds 27 C,True,
+Finite trajectories 32 C,True,
+Gate bounds 32 C,True,
+Finite trajectories 37 C,True,
+Gate bounds 37 C,True,
+Finite trajectories 42 C,True,
+Gate bounds 42 C,True,
+Membrane reference 6.3 C,True,1.3918688424041648e-06
+Membrane reference 27 C,True,2.5280037618813367e-08
+Membrane reference 32 C,True,3.1017791002341255e-07
+Membrane reference 37 C,True,5.703166650050662e-07
+Membrane reference 42 C,True,1.8117442124321315e-07
+Cable propagation classification 6.3 C,True,
+Cable reference arrival 6.3 C,True,0.0011811388255349442
+Cable spatial refinement 6.3 C,True,
+Cable propagation classification 27 C,True,
+Cable reference arrival 27 C,True,0.005458520781030707
+Cable spatial refinement 27 C,True,
+Cable propagation classification 32 C,True,
+Cable reference arrival 32 C,True,0.010397378635165211
+Cable spatial refinement 32 C,True,
+Cable propagation classification 37 C,True,
+Cable propagation classification 42 C,True,
+"Lesion grid and reference 27 C, lesion=False",True,
+"Lesion grid and reference 27 C, lesion=True",True,
+"Lesion grid and reference 28 C, lesion=False",True,
+"Lesion grid and reference 28 C, lesion=True",True,
+Thermal block in selected lesion,True,
+Healthy cable at both temperatures,True,
+Distal thermal block,True,
+Selected lesion transmission at lower temperature,True,
+Refractory first event precedes second 6.3 C,True,
+Refractory first event precedes second 27 C,True,
+Refractory first event precedes second 32 C,True,
+Refractory first event precedes second 37 C,True,
+Refractory first event precedes second 42 C,True,

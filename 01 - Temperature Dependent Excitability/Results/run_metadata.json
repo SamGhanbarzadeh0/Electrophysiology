@@ -1,0 +1,10 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "elapsed_s": 98.12169789700056,
+  "tests_passed": 62,
+  "tests_total": 62,
+  "figures": 7,
+  "tables": 13,
+  "output": "Temperature_Dependent_Excitability_Output"
+}
