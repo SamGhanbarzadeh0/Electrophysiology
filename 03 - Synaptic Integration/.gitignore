@@ -1,0 +1,4 @@
+Synaptic_Integration_Output/
+Results/simulation_trajectories.npz
+__pycache__/
+.ipynb_checkpoints/

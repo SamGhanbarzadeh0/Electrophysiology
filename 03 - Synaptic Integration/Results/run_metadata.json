@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "C": 100.0,
+    "gL": 10.0,
+    "EL": -70.0,
+    "threshold": -55.0,
+    "reset": -75.0,
+    "refractory": 2.0,
+    "gE": 1.0,
+    "tauE": 5.0,
+    "EE": 0.0,
+    "gI": 2.0,
+    "tauI": 10.0,
+    "EI": -80.0
+  },
+  "dt_ms": 0.05,
+  "probability_dt_ms": 0.1,
+  "seed": 2026,
+  "jitter_sd_ms": 3.0,
+  "trials_per_condition": 500,
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.0",
+  "validation_passed": 26,
+  "validation_total": 26
+}

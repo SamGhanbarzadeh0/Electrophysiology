@@ -1,0 +1,15 @@
+Parameter,Value
+C_m (pF),100.0
+g_L (nS),10.0
+tau_m (ms),10.0
+R_m (MΩ),100.0
+E_L (mV),-70.0
+V_th (mV),-55.0
+V_reset (mV),-75.0
+Refractory (ms),2.0
+g_E (nS),1.0
+tau_E (ms),5.0
+E_E (mV),0.0
+g_I (nS),2.0
+tau_I (ms),10.0
+E_I (mV),-80.0

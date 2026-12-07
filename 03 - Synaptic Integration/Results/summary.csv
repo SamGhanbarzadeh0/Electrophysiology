@@ -1,0 +1,9 @@
+Metric,Value
+Single EPSP peak (mV),3.7254244218245844
+Single IPSP trough (mV),-1.3156158435133563
+Minimum simultaneous excitatory events,5
+Temporal critical interval (ms),2.592456817626953
+Two-event train crosses threshold,False
+Coincident pure-shunt reduction (%),7.696896358565686
+Coincident hyperpolarizing spike count,0
+Coincident pure-shunt spike count,0

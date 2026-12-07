@@ -40,4 +40,4 @@ A minimal two-neuron model of associative learning under a bounded Hebbian plast
 
 A recurrent network of adaptive exponential integrate-and-fire neurons is used to study the relationship between excitation–inhibition balance, bistability and seizure-like synchronisation. The project also considers the effects of external perturbations on the onset and suppression of synchronous activity.
 
-Projects 01 and 02 include simulation notebooks, source code, figures and numerical results. The remaining projects will be added as their files are reviewed.
+Projects 01-03 include simulation notebooks, figures and numerical results. The remaining projects will be added as their files are reviewed.

@@ -1,0 +1,2 @@
+N_min_coincident,Train_size,Critical_interval_ms,Bracket_low_ms,Bracket_high_ms,Two_events_ever_fire
+5,5,2.592456817626953,2.5924530029296875,2.5924606323242188,False
