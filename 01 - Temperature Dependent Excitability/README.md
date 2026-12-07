@@ -18,7 +18,41 @@ At 6.3 °C, the membrane generates seven sodium-supported events during a 100 ms
 
 The threshold refers to the sodium-supported -20 mV crossing criterion. Widths are measured at 1.25 times this threshold. The dash denotes failure of distal propagation under the specified cable stimulus.
 
-The loaded axon conducts at 27 °C but fails at 28 °C, although the homogeneous axon conducts at both temperatures. These findings are specific to the model and the stimulation protocol. The [project report](Report/Report.md) contains the equations, experimental protocols, all seven figures, numerical comparisons and links to the complete tables.
+### Response morphology and firing
+
+![Spike morphology and current-firing curves](Figures/02_Spike_Morphology_and_Firing.png)
+
+At 1.25 times the temperature-specific step threshold, the first response narrows from 1.428 ms at 6.3 °C to 0.154 ms at 42 °C. The current-firing curves express event counts over a 100 ms window; a single onset event is not evidence of sustained firing.
+
+### Paired-pulse recovery
+
+![Refractory recovery at three second-pulse amplitudes](Figures/03_Refractory_Recovery.png)
+
+With the second pulse at twice the single-pulse threshold, the minimum recovery delay decreases from 11.099 ms at 6.3 °C to 0.306 ms at 42 °C. Recovery depends on the second-pulse amplitude as well as temperature.
+
+### Axonal propagation
+
+![Spatiotemporal voltage and conduction velocity](Figures/04_Axonal_Propagation.png)
+
+In the homogeneous cable, conduction velocity increases between 6.3 and 27 °C and decreases slightly at 32 °C. The prescribed stimulus fails to produce distal propagation at 37 and 42 °C.
+
+### Temperature-sensitive conduction block
+
+![Conduction profiles and thermal block](Figures/05_Conduction_and_Thermal_Block.png)
+
+The loaded axon conducts at 27 °C but fails at 28 °C, although the homogeneous axon conducts at both temperatures.
+
+![Homogeneous and electrically loaded cables at 27 and 28 degrees Celsius](Figures/06_Uhthoff_Analogue.png)
+
+The increased capacitance and leak represent a simplified electrical load, not an anatomical model of demyelination. The temperature at which conduction fails is specific to the model and stimulation protocol.
+
+### Numerical validation
+
+![Numerical solver comparisons and load sensitivity](Figures/07_Numerical_Validation.png)
+
+The membrane solution is compared with DOP853, and cable propagation is checked against a method-of-lines solution and temporal and spatial refinement. All 62 numerical checks passed in the archived run.
+
+The [project report](Report/Report.md) contains the equations, experimental protocols, detailed numerical comparisons and links to the complete tables.
 
 ## Files and execution
 
