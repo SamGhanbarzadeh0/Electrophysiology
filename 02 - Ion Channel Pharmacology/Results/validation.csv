@@ -1,0 +1,75 @@
+test,passed,value
+rest current balance,True,-5.773159728050814e-15
+vtrap at zero,True,
+use factors analytic,True,
+use factors periodic,True,
+bounded active block,True,
+control spikes,True,7
+no zero widths,True,
+missing morphology if no spikes,True,
+threshold finite range,True,
+TEA and 4-AP normalized equivalence,True,
+zero dose equivalent,True,
+TTX high dose nonfiring,True,
+calibration constants positive,True,
+crossing threshold no greater than Na-supported threshold,True,
+passive zero crossing rejected,True,
+all six zero-dose threshold equivalence,True,
+combined zero grid control,True,
+combined diagonal matches matched dose,True,
+pace response fractions bounded,True,
+pace block bounded,True,
+Control dt=0.04 spike count,True,
+Control dt=0.04 gates,True,
+Control dt=0.04 spike timing,True,4.984315708611575e-05
+Control dt=0.02 spike count,True,
+Control dt=0.02 gates,True,
+Control dt=0.02 spike timing,True,3.237879994344439e-06
+Control dt=0.01 spike count,True,
+Control dt=0.01 gates,True,
+Control dt=0.01 spike timing,True,2.0674382028573746e-07
+TTX 0.1 dt=0.04 spike count,True,
+TTX 0.1 dt=0.04 gates,True,
+TTX 0.1 dt=0.04 spike timing,True,4.787363067748629e-05
+TTX 0.1 dt=0.02 spike count,True,
+TTX 0.1 dt=0.02 gates,True,
+TTX 0.1 dt=0.02 spike timing,True,3.0405810207412287e-06
+TTX 0.1 dt=0.01 spike count,True,
+TTX 0.1 dt=0.01 gates,True,
+TTX 0.1 dt=0.01 spike timing,True,1.9139699247716635e-07
+TEA 1 dt=0.04 spike count,True,
+TEA 1 dt=0.04 gates,True,
+TEA 1 dt=0.04 spike timing,True,7.52215418913238e-05
+TEA 1 dt=0.02 spike count,True,
+TEA 1 dt=0.02 gates,True,
+TEA 1 dt=0.02 spike timing,True,4.985088636999535e-06
+TEA 1 dt=0.01 spike count,True,
+TEA 1 dt=0.01 gates,True,
+TEA 1 dt=0.01 spike timing,True,3.251510491963927e-07
+Lidocaine 0.1 dt=0.04 spike count,True,
+Lidocaine 0.1 dt=0.04 gates,True,
+Lidocaine 0.1 dt=0.04 spike timing,True,0.0008382142458871478
+Lidocaine 0.1 dt=0.02 spike count,True,
+Lidocaine 0.1 dt=0.02 gates,True,
+Lidocaine 0.1 dt=0.02 spike timing,True,0.00019569267816166303
+Lidocaine 0.1 dt=0.01 spike count,True,
+Lidocaine 0.1 dt=0.01 gates,True,
+Lidocaine 0.1 dt=0.01 spike timing,True,0.00017344897410076499
+Combined 0.1 dt=0.04 spike count,True,
+Combined 0.1 dt=0.04 gates,True,
+Combined 0.1 dt=0.04 spike timing,True,4.1881847621993984e-05
+Combined 0.1 dt=0.02 spike count,True,
+Combined 0.1 dt=0.02 gates,True,
+Combined 0.1 dt=0.02 spike timing,True,2.7220636269476017e-06
+Combined 0.1 dt=0.01 spike count,True,
+Combined 0.1 dt=0.01 gates,True,
+Combined 0.1 dt=0.01 spike timing,True,1.7387962714110472e-07
+Lidocaine + 4-AP 0.1 dt=0.04 spike count,True,
+Lidocaine + 4-AP 0.1 dt=0.04 gates,True,
+Lidocaine + 4-AP 0.1 dt=0.04 spike timing,True,0.0025642824288070187
+Lidocaine + 4-AP 0.1 dt=0.02 spike count,True,
+Lidocaine + 4-AP 0.1 dt=0.02 gates,True,
+Lidocaine + 4-AP 0.1 dt=0.02 spike timing,True,0.0007109458582092998
+Lidocaine + 4-AP 0.1 dt=0.01 spike count,True,
+Lidocaine + 4-AP 0.1 dt=0.01 gates,True,
+Lidocaine + 4-AP 0.1 dt=0.01 spike timing,True,0.0004696218787643147

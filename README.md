@@ -10,7 +10,7 @@ An investigation of temperature-dependent ion channel kinetics in the Hodgkin–
 
 **[02 - Ion Channel Pharmacology](02%20-%20Ion%20Channel%20Pharmacology)**
 
-The effects of tetrodotoxin, tetraethylammonium, lidocaine and 4-aminopyridine on membrane excitability are examined through concentration-dependent changes in sodium and potassium conductance. Particular attention is given to combined channel blockade and the use-dependent action of lidocaine.
+A Hodgkin-Huxley model of sodium and potassium channel block under TTX, TEA, lidocaine and 4-aminopyridine. The simulations compare dose-response curves, membrane voltage and combined blockade, with a separate analysis of activity-dependent lidocaine block during 10 and 50 Hz stimulation.
 
 **[03 - Synaptic Integration](03%20-%20Synaptic%20Integration)**
 
@@ -40,4 +40,4 @@ A minimal two-neuron model of associative learning under a bounded Hebbian plast
 
 A recurrent network of adaptive exponential integrate-and-fire neurons is used to study the relationship between excitation–inhibition balance, bistability and seizure-like synchronisation. The project also considers the effects of external perturbations on the onset and suppression of synchronous activity.
 
-Project 01 includes the simulation notebook, source code, figures, numerical results and a written report. The remaining projects will be added as their files are reviewed.
+Projects 01 and 02 include simulation notebooks, source code, figures and numerical results. The remaining projects will be added as their files are reviewed.

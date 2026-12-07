@@ -1,0 +1,5 @@
+drug,IC50,unit,channel,Hill_n
+TTX,5.0,nM,Na,1.0
+TEA,0.4,mM,K,1.0
+Lidocaine,100.0,µM,Na,1.0
+4-AP,1.0,mM,K,1.0

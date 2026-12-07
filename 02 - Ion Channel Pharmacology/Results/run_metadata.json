@@ -1,0 +1,13 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.0",
+  "dt_ms": 0.02,
+  "validation_passed": 74,
+  "validation_total": 74,
+  "dose_count": 33,
+  "use_A": 9.534398826230575,
+  "use_K": 13.155725288643428
+}

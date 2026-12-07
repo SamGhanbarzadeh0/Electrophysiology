@@ -1,0 +1,2 @@
+spikes,rate_Hz,latency_ms,amplitude_mV,width_ms,peak_mV,pre_spikes,pre_voltage_mV,end_voltage_mV,threshold_uA_cm2,crossing_threshold_uA_cm2
+7,70.0,1.9014049869136567,105.26526140018834,1.4720577114782283,40.26553896645377,0,-64.99972243373458,-62.172005650684675,2.2412109375,2.2412109375

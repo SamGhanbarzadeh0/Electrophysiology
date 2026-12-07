@@ -1,0 +1,7 @@
+frequency_Hz,condition,spike_count,pulse_response_fraction,mean_Na_block,max_Na_block
+10,Control,10,1.0,0.0,0.0
+10,Tonic lidocaine,10,1.0,0.09090909090909091,0.09090909090909091
+10,Use-dependent lidocaine,10,1.0,0.18893874291285534,0.2304475738772668
+50,Control,50,1.0,0.0,0.0
+50,Tonic lidocaine,50,1.0,0.09090909090909091,0.09090909090909091
+50,Use-dependent lidocaine,50,1.0,0.41285370925083814,0.4743445991529158
