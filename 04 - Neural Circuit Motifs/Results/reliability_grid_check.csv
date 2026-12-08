@@ -1,0 +1,721 @@
+motif,nominal_current_uA_cm2,drive,trial,coarse_count1,fine_count1,coarse_count2,fine_count2
+Uncoupled,1.120473027229309,source only,0,0,0,0,0
+Uncoupled,1.120473027229309,source only,20,0,0,0,0
+Uncoupled,1.120473027229309,source only,40,1,1,0,0
+Uncoupled,1.120473027229309,source only,60,0,0,0,0
+Uncoupled,1.120473027229309,source only,80,0,0,0,0
+Uncoupled,1.120473027229309,source only,100,0,0,0,0
+Uncoupled,1.120473027229309,source only,120,1,1,0,0
+Uncoupled,1.120473027229309,source only,140,1,1,0,0
+Uncoupled,1.120473027229309,source only,160,0,0,0,0
+Uncoupled,1.120473027229309,source only,180,1,1,0,0
+Uncoupled,1.120473027229309,dual drive,0,0,0,0,0
+Uncoupled,1.120473027229309,dual drive,20,0,0,0,0
+Uncoupled,1.120473027229309,dual drive,40,1,1,0,0
+Uncoupled,1.120473027229309,dual drive,60,0,0,0,0
+Uncoupled,1.120473027229309,dual drive,80,0,0,1,1
+Uncoupled,1.120473027229309,dual drive,100,0,0,0,0
+Uncoupled,1.120473027229309,dual drive,120,1,1,0,0
+Uncoupled,1.120473027229309,dual drive,140,1,1,0,0
+Uncoupled,1.120473027229309,dual drive,160,0,0,0,0
+Uncoupled,1.120473027229309,dual drive,180,1,1,0,0
+Uncoupled,2.240946054458618,source only,0,0,0,0,0
+Uncoupled,2.240946054458618,source only,20,1,1,0,0
+Uncoupled,2.240946054458618,source only,40,1,1,0,0
+Uncoupled,2.240946054458618,source only,60,1,1,0,0
+Uncoupled,2.240946054458618,source only,80,1,1,0,0
+Uncoupled,2.240946054458618,source only,100,1,1,0,0
+Uncoupled,2.240946054458618,source only,120,1,1,0,0
+Uncoupled,2.240946054458618,source only,140,1,1,0,0
+Uncoupled,2.240946054458618,source only,160,0,0,0,0
+Uncoupled,2.240946054458618,source only,180,1,1,0,0
+Uncoupled,2.240946054458618,dual drive,0,0,0,1,1
+Uncoupled,2.240946054458618,dual drive,20,1,1,0,0
+Uncoupled,2.240946054458618,dual drive,40,1,1,0,0
+Uncoupled,2.240946054458618,dual drive,60,1,1,0,0
+Uncoupled,2.240946054458618,dual drive,80,1,1,1,1
+Uncoupled,2.240946054458618,dual drive,100,1,1,1,1
+Uncoupled,2.240946054458618,dual drive,120,1,1,1,1
+Uncoupled,2.240946054458618,dual drive,140,1,1,1,1
+Uncoupled,2.240946054458618,dual drive,160,0,0,0,0
+Uncoupled,2.240946054458618,dual drive,180,1,1,0,0
+Uncoupled,4.481892108917236,source only,0,1,1,0,0
+Uncoupled,4.481892108917236,source only,20,1,1,0,0
+Uncoupled,4.481892108917236,source only,40,2,2,0,0
+Uncoupled,4.481892108917236,source only,60,1,1,0,0
+Uncoupled,4.481892108917236,source only,80,1,1,0,0
+Uncoupled,4.481892108917236,source only,100,1,1,0,0
+Uncoupled,4.481892108917236,source only,120,6,6,0,0
+Uncoupled,4.481892108917236,source only,140,1,1,0,0
+Uncoupled,4.481892108917236,source only,160,1,1,0,0
+Uncoupled,4.481892108917236,source only,180,6,6,0,0
+Uncoupled,4.481892108917236,dual drive,0,1,1,1,1
+Uncoupled,4.481892108917236,dual drive,20,1,1,1,1
+Uncoupled,4.481892108917236,dual drive,40,2,2,1,1
+Uncoupled,4.481892108917236,dual drive,60,1,1,1,1
+Uncoupled,4.481892108917236,dual drive,80,1,1,6,6
+Uncoupled,4.481892108917236,dual drive,100,1,1,1,1
+Uncoupled,4.481892108917236,dual drive,120,6,6,1,1
+Uncoupled,4.481892108917236,dual drive,140,1,1,1,1
+Uncoupled,4.481892108917236,dual drive,160,1,1,1,1
+Uncoupled,4.481892108917236,dual drive,180,6,6,1,1
+Uncoupled,6.7228381633758545,source only,0,1,1,0,0
+Uncoupled,6.7228381633758545,source only,20,6,6,0,0
+Uncoupled,6.7228381633758545,source only,40,7,7,0,0
+Uncoupled,6.7228381633758545,source only,60,7,7,0,0
+Uncoupled,6.7228381633758545,source only,80,6,6,0,0
+Uncoupled,6.7228381633758545,source only,100,6,6,0,0
+Uncoupled,6.7228381633758545,source only,120,7,7,0,0
+Uncoupled,6.7228381633758545,source only,140,7,7,0,0
+Uncoupled,6.7228381633758545,source only,160,1,1,0,0
+Uncoupled,6.7228381633758545,source only,180,7,7,0,0
+Uncoupled,6.7228381633758545,dual drive,0,1,1,6,6
+Uncoupled,6.7228381633758545,dual drive,20,6,6,2,2
+Uncoupled,6.7228381633758545,dual drive,40,7,7,2,2
+Uncoupled,6.7228381633758545,dual drive,60,7,7,6,6
+Uncoupled,6.7228381633758545,dual drive,80,6,6,7,7
+Uncoupled,6.7228381633758545,dual drive,100,6,6,6,6
+Uncoupled,6.7228381633758545,dual drive,120,7,7,6,6
+Uncoupled,6.7228381633758545,dual drive,140,7,7,6,6
+Uncoupled,6.7228381633758545,dual drive,160,1,1,6,6
+Uncoupled,6.7228381633758545,dual drive,180,7,7,2,2
+Uncoupled,10.0,source only,0,7,7,0,0
+Uncoupled,10.0,source only,20,7,7,0,0
+Uncoupled,10.0,source only,40,8,8,0,0
+Uncoupled,10.0,source only,60,7,7,0,0
+Uncoupled,10.0,source only,80,7,7,0,0
+Uncoupled,10.0,source only,100,7,7,0,0
+Uncoupled,10.0,source only,120,8,8,0,0
+Uncoupled,10.0,source only,140,8,8,0,0
+Uncoupled,10.0,source only,160,7,7,0,0
+Uncoupled,10.0,source only,180,8,8,0,0
+Uncoupled,10.0,dual drive,0,7,7,7,7
+Uncoupled,10.0,dual drive,20,7,7,7,7
+Uncoupled,10.0,dual drive,40,8,8,7,7
+Uncoupled,10.0,dual drive,60,7,7,7,7
+Uncoupled,10.0,dual drive,80,7,7,8,8
+Uncoupled,10.0,dual drive,100,7,7,7,7
+Uncoupled,10.0,dual drive,120,8,8,7,7
+Uncoupled,10.0,dual drive,140,8,8,7,7
+Uncoupled,10.0,dual drive,160,7,7,7,7
+Uncoupled,10.0,dual drive,180,8,8,7,7
+Uncoupled,20.0,source only,0,9,9,0,0
+Uncoupled,20.0,source only,20,9,9,0,0
+Uncoupled,20.0,source only,40,9,9,0,0
+Uncoupled,20.0,source only,60,9,9,0,0
+Uncoupled,20.0,source only,80,9,9,0,0
+Uncoupled,20.0,source only,100,9,9,0,0
+Uncoupled,20.0,source only,120,9,9,0,0
+Uncoupled,20.0,source only,140,9,9,0,0
+Uncoupled,20.0,source only,160,9,9,0,0
+Uncoupled,20.0,source only,180,9,9,0,0
+Uncoupled,20.0,dual drive,0,9,9,9,9
+Uncoupled,20.0,dual drive,20,9,9,9,9
+Uncoupled,20.0,dual drive,40,9,9,9,9
+Uncoupled,20.0,dual drive,60,9,9,9,9
+Uncoupled,20.0,dual drive,80,9,9,9,9
+Uncoupled,20.0,dual drive,100,9,9,9,9
+Uncoupled,20.0,dual drive,120,9,9,9,9
+Uncoupled,20.0,dual drive,140,9,9,9,9
+Uncoupled,20.0,dual drive,160,9,9,9,9
+Uncoupled,20.0,dual drive,180,9,9,9,9
+Mutual excitation,1.120473027229309,source only,0,0,0,0,0
+Mutual excitation,1.120473027229309,source only,20,0,0,0,0
+Mutual excitation,1.120473027229309,source only,40,1,1,1,1
+Mutual excitation,1.120473027229309,source only,60,0,0,0,0
+Mutual excitation,1.120473027229309,source only,80,0,0,0,0
+Mutual excitation,1.120473027229309,source only,100,0,0,0,0
+Mutual excitation,1.120473027229309,source only,120,1,1,1,1
+Mutual excitation,1.120473027229309,source only,140,1,1,1,1
+Mutual excitation,1.120473027229309,source only,160,0,0,0,0
+Mutual excitation,1.120473027229309,source only,180,1,1,1,1
+Mutual excitation,1.120473027229309,dual drive,0,0,0,0,0
+Mutual excitation,1.120473027229309,dual drive,20,0,0,0,0
+Mutual excitation,1.120473027229309,dual drive,40,1,1,1,1
+Mutual excitation,1.120473027229309,dual drive,60,0,0,0,0
+Mutual excitation,1.120473027229309,dual drive,80,1,1,1,1
+Mutual excitation,1.120473027229309,dual drive,100,0,0,0,0
+Mutual excitation,1.120473027229309,dual drive,120,1,1,1,1
+Mutual excitation,1.120473027229309,dual drive,140,1,1,1,1
+Mutual excitation,1.120473027229309,dual drive,160,0,0,0,0
+Mutual excitation,1.120473027229309,dual drive,180,1,1,1,1
+Mutual excitation,2.240946054458618,source only,0,0,0,0,0
+Mutual excitation,2.240946054458618,source only,20,1,1,1,1
+Mutual excitation,2.240946054458618,source only,40,1,1,1,1
+Mutual excitation,2.240946054458618,source only,60,1,1,1,1
+Mutual excitation,2.240946054458618,source only,80,1,1,1,1
+Mutual excitation,2.240946054458618,source only,100,1,1,1,1
+Mutual excitation,2.240946054458618,source only,120,1,1,1,1
+Mutual excitation,2.240946054458618,source only,140,1,1,1,1
+Mutual excitation,2.240946054458618,source only,160,0,0,0,0
+Mutual excitation,2.240946054458618,source only,180,1,1,1,1
+Mutual excitation,2.240946054458618,dual drive,0,1,1,1,1
+Mutual excitation,2.240946054458618,dual drive,20,1,1,1,1
+Mutual excitation,2.240946054458618,dual drive,40,1,1,1,1
+Mutual excitation,2.240946054458618,dual drive,60,1,1,1,1
+Mutual excitation,2.240946054458618,dual drive,80,1,1,1,1
+Mutual excitation,2.240946054458618,dual drive,100,1,1,1,1
+Mutual excitation,2.240946054458618,dual drive,120,1,1,1,1
+Mutual excitation,2.240946054458618,dual drive,140,1,1,1,1
+Mutual excitation,2.240946054458618,dual drive,160,0,0,0,0
+Mutual excitation,2.240946054458618,dual drive,180,1,1,1,1
+Mutual excitation,4.481892108917236,source only,0,1,1,1,1
+Mutual excitation,4.481892108917236,source only,20,1,1,1,1
+Mutual excitation,4.481892108917236,source only,40,1,1,1,1
+Mutual excitation,4.481892108917236,source only,60,1,1,1,1
+Mutual excitation,4.481892108917236,source only,80,1,1,1,1
+Mutual excitation,4.481892108917236,source only,100,1,1,1,1
+Mutual excitation,4.481892108917236,source only,120,1,1,1,1
+Mutual excitation,4.481892108917236,source only,140,1,1,1,1
+Mutual excitation,4.481892108917236,source only,160,1,1,1,1
+Mutual excitation,4.481892108917236,source only,180,1,1,1,1
+Mutual excitation,4.481892108917236,dual drive,0,1,1,1,1
+Mutual excitation,4.481892108917236,dual drive,20,1,1,1,1
+Mutual excitation,4.481892108917236,dual drive,40,1,1,1,1
+Mutual excitation,4.481892108917236,dual drive,60,1,1,1,1
+Mutual excitation,4.481892108917236,dual drive,80,1,1,1,1
+Mutual excitation,4.481892108917236,dual drive,100,1,1,1,1
+Mutual excitation,4.481892108917236,dual drive,120,1,1,1,1
+Mutual excitation,4.481892108917236,dual drive,140,1,1,1,1
+Mutual excitation,4.481892108917236,dual drive,160,1,1,1,1
+Mutual excitation,4.481892108917236,dual drive,180,1,1,1,1
+Mutual excitation,6.7228381633758545,source only,0,1,1,1,1
+Mutual excitation,6.7228381633758545,source only,20,1,1,1,1
+Mutual excitation,6.7228381633758545,source only,40,1,1,1,1
+Mutual excitation,6.7228381633758545,source only,60,1,1,1,1
+Mutual excitation,6.7228381633758545,source only,80,1,1,1,1
+Mutual excitation,6.7228381633758545,source only,100,1,1,1,1
+Mutual excitation,6.7228381633758545,source only,120,1,1,1,1
+Mutual excitation,6.7228381633758545,source only,140,1,1,1,1
+Mutual excitation,6.7228381633758545,source only,160,1,1,1,1
+Mutual excitation,6.7228381633758545,source only,180,1,1,1,1
+Mutual excitation,6.7228381633758545,dual drive,0,1,1,1,1
+Mutual excitation,6.7228381633758545,dual drive,20,1,1,1,1
+Mutual excitation,6.7228381633758545,dual drive,40,1,1,1,1
+Mutual excitation,6.7228381633758545,dual drive,60,1,1,1,1
+Mutual excitation,6.7228381633758545,dual drive,80,1,1,1,1
+Mutual excitation,6.7228381633758545,dual drive,100,1,1,1,1
+Mutual excitation,6.7228381633758545,dual drive,120,1,1,1,1
+Mutual excitation,6.7228381633758545,dual drive,140,1,1,1,1
+Mutual excitation,6.7228381633758545,dual drive,160,1,1,1,1
+Mutual excitation,6.7228381633758545,dual drive,180,1,1,1,1
+Mutual excitation,10.0,source only,0,1,1,1,1
+Mutual excitation,10.0,source only,20,1,1,1,1
+Mutual excitation,10.0,source only,40,2,2,2,2
+Mutual excitation,10.0,source only,60,1,1,1,1
+Mutual excitation,10.0,source only,80,1,1,1,1
+Mutual excitation,10.0,source only,100,1,1,1,1
+Mutual excitation,10.0,source only,120,2,2,2,2
+Mutual excitation,10.0,source only,140,2,2,1,1
+Mutual excitation,10.0,source only,160,1,1,1,1
+Mutual excitation,10.0,source only,180,2,2,2,2
+Mutual excitation,10.0,dual drive,0,1,1,1,1
+Mutual excitation,10.0,dual drive,20,1,1,1,1
+Mutual excitation,10.0,dual drive,40,2,2,2,2
+Mutual excitation,10.0,dual drive,60,2,2,2,2
+Mutual excitation,10.0,dual drive,80,9,9,10,10
+Mutual excitation,10.0,dual drive,100,2,2,2,2
+Mutual excitation,10.0,dual drive,120,10,10,9,9
+Mutual excitation,10.0,dual drive,140,2,2,2,2
+Mutual excitation,10.0,dual drive,160,1,1,1,1
+Mutual excitation,10.0,dual drive,180,5,3,5,3
+Mutual excitation,20.0,source only,0,10,10,7,7
+Mutual excitation,20.0,source only,20,11,11,7,7
+Mutual excitation,20.0,source only,40,11,11,7,7
+Mutual excitation,20.0,source only,60,11,11,7,7
+Mutual excitation,20.0,source only,80,11,11,7,7
+Mutual excitation,20.0,source only,100,11,11,7,7
+Mutual excitation,20.0,source only,120,11,11,7,7
+Mutual excitation,20.0,source only,140,11,11,7,7
+Mutual excitation,20.0,source only,160,10,10,7,7
+Mutual excitation,20.0,source only,180,11,11,7,7
+Mutual excitation,20.0,dual drive,0,9,9,9,9
+Mutual excitation,20.0,dual drive,20,9,9,9,9
+Mutual excitation,20.0,dual drive,40,10,10,10,10
+Mutual excitation,20.0,dual drive,60,9,8,8,9
+Mutual excitation,20.0,dual drive,80,8,8,8,8
+Mutual excitation,20.0,dual drive,100,8,8,8,8
+Mutual excitation,20.0,dual drive,120,8,8,8,8
+Mutual excitation,20.0,dual drive,140,8,8,8,8
+Mutual excitation,20.0,dual drive,160,9,9,9,9
+Mutual excitation,20.0,dual drive,180,10,9,11,10
+Mutual inhibition,1.120473027229309,source only,0,0,0,0,0
+Mutual inhibition,1.120473027229309,source only,20,0,0,0,0
+Mutual inhibition,1.120473027229309,source only,40,1,1,0,0
+Mutual inhibition,1.120473027229309,source only,60,0,0,0,0
+Mutual inhibition,1.120473027229309,source only,80,0,0,0,0
+Mutual inhibition,1.120473027229309,source only,100,0,0,0,0
+Mutual inhibition,1.120473027229309,source only,120,1,1,0,0
+Mutual inhibition,1.120473027229309,source only,140,1,1,0,0
+Mutual inhibition,1.120473027229309,source only,160,0,0,0,0
+Mutual inhibition,1.120473027229309,source only,180,1,1,0,0
+Mutual inhibition,1.120473027229309,dual drive,0,0,0,0,0
+Mutual inhibition,1.120473027229309,dual drive,20,0,0,0,0
+Mutual inhibition,1.120473027229309,dual drive,40,1,1,0,0
+Mutual inhibition,1.120473027229309,dual drive,60,0,0,0,0
+Mutual inhibition,1.120473027229309,dual drive,80,0,0,1,1
+Mutual inhibition,1.120473027229309,dual drive,100,0,0,0,0
+Mutual inhibition,1.120473027229309,dual drive,120,1,1,0,0
+Mutual inhibition,1.120473027229309,dual drive,140,1,1,0,0
+Mutual inhibition,1.120473027229309,dual drive,160,0,0,0,0
+Mutual inhibition,1.120473027229309,dual drive,180,1,1,0,0
+Mutual inhibition,2.240946054458618,source only,0,0,0,0,0
+Mutual inhibition,2.240946054458618,source only,20,1,1,0,0
+Mutual inhibition,2.240946054458618,source only,40,1,1,0,0
+Mutual inhibition,2.240946054458618,source only,60,1,1,0,0
+Mutual inhibition,2.240946054458618,source only,80,1,1,0,0
+Mutual inhibition,2.240946054458618,source only,100,1,1,0,0
+Mutual inhibition,2.240946054458618,source only,120,1,1,0,0
+Mutual inhibition,2.240946054458618,source only,140,1,1,0,0
+Mutual inhibition,2.240946054458618,source only,160,0,0,0,0
+Mutual inhibition,2.240946054458618,source only,180,1,1,0,0
+Mutual inhibition,2.240946054458618,dual drive,0,0,0,1,1
+Mutual inhibition,2.240946054458618,dual drive,20,1,1,0,0
+Mutual inhibition,2.240946054458618,dual drive,40,1,1,0,0
+Mutual inhibition,2.240946054458618,dual drive,60,1,1,0,0
+Mutual inhibition,2.240946054458618,dual drive,80,1,1,1,1
+Mutual inhibition,2.240946054458618,dual drive,100,1,1,1,1
+Mutual inhibition,2.240946054458618,dual drive,120,1,1,1,1
+Mutual inhibition,2.240946054458618,dual drive,140,1,1,0,0
+Mutual inhibition,2.240946054458618,dual drive,160,0,0,0,0
+Mutual inhibition,2.240946054458618,dual drive,180,1,1,0,0
+Mutual inhibition,4.481892108917236,source only,0,1,1,0,0
+Mutual inhibition,4.481892108917236,source only,20,1,1,0,0
+Mutual inhibition,4.481892108917236,source only,40,2,2,0,0
+Mutual inhibition,4.481892108917236,source only,60,1,1,0,0
+Mutual inhibition,4.481892108917236,source only,80,1,1,0,0
+Mutual inhibition,4.481892108917236,source only,100,1,1,0,0
+Mutual inhibition,4.481892108917236,source only,120,6,6,0,0
+Mutual inhibition,4.481892108917236,source only,140,1,1,0,0
+Mutual inhibition,4.481892108917236,source only,160,1,1,0,0
+Mutual inhibition,4.481892108917236,source only,180,6,6,0,0
+Mutual inhibition,4.481892108917236,dual drive,0,1,1,1,1
+Mutual inhibition,4.481892108917236,dual drive,20,1,1,1,1
+Mutual inhibition,4.481892108917236,dual drive,40,1,1,1,1
+Mutual inhibition,4.481892108917236,dual drive,60,1,1,1,1
+Mutual inhibition,4.481892108917236,dual drive,80,1,1,1,1
+Mutual inhibition,4.481892108917236,dual drive,100,1,1,1,1
+Mutual inhibition,4.481892108917236,dual drive,120,1,1,1,1
+Mutual inhibition,4.481892108917236,dual drive,140,1,1,1,1
+Mutual inhibition,4.481892108917236,dual drive,160,1,1,1,1
+Mutual inhibition,4.481892108917236,dual drive,180,1,1,1,1
+Mutual inhibition,6.7228381633758545,source only,0,1,1,0,0
+Mutual inhibition,6.7228381633758545,source only,20,6,6,0,0
+Mutual inhibition,6.7228381633758545,source only,40,7,7,0,0
+Mutual inhibition,6.7228381633758545,source only,60,7,7,0,0
+Mutual inhibition,6.7228381633758545,source only,80,6,6,0,0
+Mutual inhibition,6.7228381633758545,source only,100,6,6,0,0
+Mutual inhibition,6.7228381633758545,source only,120,7,7,0,0
+Mutual inhibition,6.7228381633758545,source only,140,7,7,0,0
+Mutual inhibition,6.7228381633758545,source only,160,1,1,0,0
+Mutual inhibition,6.7228381633758545,source only,180,7,7,0,0
+Mutual inhibition,6.7228381633758545,dual drive,0,1,1,1,1
+Mutual inhibition,6.7228381633758545,dual drive,20,1,1,1,1
+Mutual inhibition,6.7228381633758545,dual drive,40,1,1,1,1
+Mutual inhibition,6.7228381633758545,dual drive,60,1,1,1,1
+Mutual inhibition,6.7228381633758545,dual drive,80,1,1,7,7
+Mutual inhibition,6.7228381633758545,dual drive,100,1,1,1,1
+Mutual inhibition,6.7228381633758545,dual drive,120,7,7,1,1
+Mutual inhibition,6.7228381633758545,dual drive,140,1,1,1,1
+Mutual inhibition,6.7228381633758545,dual drive,160,1,1,1,1
+Mutual inhibition,6.7228381633758545,dual drive,180,6,6,1,1
+Mutual inhibition,10.0,source only,0,7,7,0,0
+Mutual inhibition,10.0,source only,20,7,7,0,0
+Mutual inhibition,10.0,source only,40,8,8,0,0
+Mutual inhibition,10.0,source only,60,7,7,0,0
+Mutual inhibition,10.0,source only,80,7,7,0,0
+Mutual inhibition,10.0,source only,100,7,7,0,0
+Mutual inhibition,10.0,source only,120,8,8,0,0
+Mutual inhibition,10.0,source only,140,8,8,0,0
+Mutual inhibition,10.0,source only,160,7,7,0,0
+Mutual inhibition,10.0,source only,180,8,8,0,0
+Mutual inhibition,10.0,dual drive,0,5,5,5,5
+Mutual inhibition,10.0,dual drive,20,5,5,5,5
+Mutual inhibition,10.0,dual drive,40,7,7,2,2
+Mutual inhibition,10.0,dual drive,60,5,5,5,5
+Mutual inhibition,10.0,dual drive,80,6,6,6,6
+Mutual inhibition,10.0,dual drive,100,5,5,5,5
+Mutual inhibition,10.0,dual drive,120,6,6,6,6
+Mutual inhibition,10.0,dual drive,140,6,6,5,6
+Mutual inhibition,10.0,dual drive,160,5,5,5,5
+Mutual inhibition,10.0,dual drive,180,7,7,2,2
+Mutual inhibition,20.0,source only,0,9,9,0,0
+Mutual inhibition,20.0,source only,20,9,9,0,0
+Mutual inhibition,20.0,source only,40,9,9,0,0
+Mutual inhibition,20.0,source only,60,9,9,0,0
+Mutual inhibition,20.0,source only,80,9,9,0,0
+Mutual inhibition,20.0,source only,100,9,9,0,0
+Mutual inhibition,20.0,source only,120,9,9,0,0
+Mutual inhibition,20.0,source only,140,9,9,0,0
+Mutual inhibition,20.0,source only,160,9,9,0,0
+Mutual inhibition,20.0,source only,180,9,9,0,0
+Mutual inhibition,20.0,dual drive,0,7,7,7,7
+Mutual inhibition,20.0,dual drive,20,7,7,7,7
+Mutual inhibition,20.0,dual drive,40,7,7,7,7
+Mutual inhibition,20.0,dual drive,60,7,7,7,7
+Mutual inhibition,20.0,dual drive,80,7,7,7,7
+Mutual inhibition,20.0,dual drive,100,7,7,7,7
+Mutual inhibition,20.0,dual drive,120,7,7,7,7
+Mutual inhibition,20.0,dual drive,140,7,7,7,7
+Mutual inhibition,20.0,dual drive,160,7,7,7,7
+Mutual inhibition,20.0,dual drive,180,7,7,7,7
+Feedforward excitation,1.120473027229309,source only,0,0,0,0,0
+Feedforward excitation,1.120473027229309,source only,20,0,0,0,0
+Feedforward excitation,1.120473027229309,source only,40,1,1,1,1
+Feedforward excitation,1.120473027229309,source only,60,0,0,0,0
+Feedforward excitation,1.120473027229309,source only,80,0,0,0,0
+Feedforward excitation,1.120473027229309,source only,100,0,0,0,0
+Feedforward excitation,1.120473027229309,source only,120,1,1,1,1
+Feedforward excitation,1.120473027229309,source only,140,1,1,1,1
+Feedforward excitation,1.120473027229309,source only,160,0,0,0,0
+Feedforward excitation,1.120473027229309,source only,180,1,1,1,1
+Feedforward excitation,1.120473027229309,dual drive,0,0,0,0,0
+Feedforward excitation,1.120473027229309,dual drive,20,0,0,0,0
+Feedforward excitation,1.120473027229309,dual drive,40,1,1,1,1
+Feedforward excitation,1.120473027229309,dual drive,60,0,0,0,0
+Feedforward excitation,1.120473027229309,dual drive,80,0,0,1,1
+Feedforward excitation,1.120473027229309,dual drive,100,0,0,0,0
+Feedforward excitation,1.120473027229309,dual drive,120,1,1,1,1
+Feedforward excitation,1.120473027229309,dual drive,140,1,1,1,1
+Feedforward excitation,1.120473027229309,dual drive,160,0,0,0,0
+Feedforward excitation,1.120473027229309,dual drive,180,1,1,1,1
+Feedforward excitation,2.240946054458618,source only,0,0,0,0,0
+Feedforward excitation,2.240946054458618,source only,20,1,1,1,1
+Feedforward excitation,2.240946054458618,source only,40,1,1,1,1
+Feedforward excitation,2.240946054458618,source only,60,1,1,1,1
+Feedforward excitation,2.240946054458618,source only,80,1,1,1,1
+Feedforward excitation,2.240946054458618,source only,100,1,1,1,1
+Feedforward excitation,2.240946054458618,source only,120,1,1,1,1
+Feedforward excitation,2.240946054458618,source only,140,1,1,1,1
+Feedforward excitation,2.240946054458618,source only,160,0,0,0,0
+Feedforward excitation,2.240946054458618,source only,180,1,1,1,1
+Feedforward excitation,2.240946054458618,dual drive,0,0,0,1,1
+Feedforward excitation,2.240946054458618,dual drive,20,1,1,1,1
+Feedforward excitation,2.240946054458618,dual drive,40,1,1,1,1
+Feedforward excitation,2.240946054458618,dual drive,60,1,1,1,1
+Feedforward excitation,2.240946054458618,dual drive,80,1,1,1,1
+Feedforward excitation,2.240946054458618,dual drive,100,1,1,1,1
+Feedforward excitation,2.240946054458618,dual drive,120,1,1,1,1
+Feedforward excitation,2.240946054458618,dual drive,140,1,1,1,1
+Feedforward excitation,2.240946054458618,dual drive,160,0,0,0,0
+Feedforward excitation,2.240946054458618,dual drive,180,1,1,1,1
+Feedforward excitation,4.481892108917236,source only,0,1,1,1,1
+Feedforward excitation,4.481892108917236,source only,20,1,1,1,1
+Feedforward excitation,4.481892108917236,source only,40,2,2,2,2
+Feedforward excitation,4.481892108917236,source only,60,1,1,1,1
+Feedforward excitation,4.481892108917236,source only,80,1,1,1,1
+Feedforward excitation,4.481892108917236,source only,100,1,1,1,1
+Feedforward excitation,4.481892108917236,source only,120,6,6,6,6
+Feedforward excitation,4.481892108917236,source only,140,1,1,1,1
+Feedforward excitation,4.481892108917236,source only,160,1,1,1,1
+Feedforward excitation,4.481892108917236,source only,180,6,6,6,6
+Feedforward excitation,4.481892108917236,dual drive,0,1,1,1,1
+Feedforward excitation,4.481892108917236,dual drive,20,1,1,1,1
+Feedforward excitation,4.481892108917236,dual drive,40,2,2,2,2
+Feedforward excitation,4.481892108917236,dual drive,60,1,1,1,1
+Feedforward excitation,4.481892108917236,dual drive,80,1,1,1,1
+Feedforward excitation,4.481892108917236,dual drive,100,1,1,1,1
+Feedforward excitation,4.481892108917236,dual drive,120,6,6,6,6
+Feedforward excitation,4.481892108917236,dual drive,140,1,1,1,1
+Feedforward excitation,4.481892108917236,dual drive,160,1,1,1,1
+Feedforward excitation,4.481892108917236,dual drive,180,6,6,6,6
+Feedforward excitation,6.7228381633758545,source only,0,1,1,1,1
+Feedforward excitation,6.7228381633758545,source only,20,6,6,6,6
+Feedforward excitation,6.7228381633758545,source only,40,7,7,6,6
+Feedforward excitation,6.7228381633758545,source only,60,7,7,6,6
+Feedforward excitation,6.7228381633758545,source only,80,6,6,6,6
+Feedforward excitation,6.7228381633758545,source only,100,6,6,6,6
+Feedforward excitation,6.7228381633758545,source only,120,7,7,7,7
+Feedforward excitation,6.7228381633758545,source only,140,7,7,6,6
+Feedforward excitation,6.7228381633758545,source only,160,1,1,1,1
+Feedforward excitation,6.7228381633758545,source only,180,7,7,7,7
+Feedforward excitation,6.7228381633758545,dual drive,0,1,1,1,1
+Feedforward excitation,6.7228381633758545,dual drive,20,6,6,6,6
+Feedforward excitation,6.7228381633758545,dual drive,40,7,7,6,6
+Feedforward excitation,6.7228381633758545,dual drive,60,7,7,6,6
+Feedforward excitation,6.7228381633758545,dual drive,80,6,6,6,6
+Feedforward excitation,6.7228381633758545,dual drive,100,6,6,6,6
+Feedforward excitation,6.7228381633758545,dual drive,120,7,7,7,7
+Feedforward excitation,6.7228381633758545,dual drive,140,7,7,6,6
+Feedforward excitation,6.7228381633758545,dual drive,160,1,1,1,1
+Feedforward excitation,6.7228381633758545,dual drive,180,7,7,7,7
+Feedforward excitation,10.0,source only,0,7,7,7,7
+Feedforward excitation,10.0,source only,20,7,7,7,7
+Feedforward excitation,10.0,source only,40,8,8,7,7
+Feedforward excitation,10.0,source only,60,7,7,7,7
+Feedforward excitation,10.0,source only,80,7,7,7,7
+Feedforward excitation,10.0,source only,100,7,7,7,7
+Feedforward excitation,10.0,source only,120,8,8,8,8
+Feedforward excitation,10.0,source only,140,8,8,7,7
+Feedforward excitation,10.0,source only,160,7,7,7,7
+Feedforward excitation,10.0,source only,180,8,8,7,7
+Feedforward excitation,10.0,dual drive,0,7,7,7,7
+Feedforward excitation,10.0,dual drive,20,7,7,7,7
+Feedforward excitation,10.0,dual drive,40,8,8,7,7
+Feedforward excitation,10.0,dual drive,60,7,7,7,7
+Feedforward excitation,10.0,dual drive,80,7,7,7,7
+Feedforward excitation,10.0,dual drive,100,7,7,7,7
+Feedforward excitation,10.0,dual drive,120,8,8,8,8
+Feedforward excitation,10.0,dual drive,140,8,8,7,7
+Feedforward excitation,10.0,dual drive,160,7,7,7,7
+Feedforward excitation,10.0,dual drive,180,8,8,7,7
+Feedforward excitation,20.0,source only,0,9,9,9,9
+Feedforward excitation,20.0,source only,20,9,9,9,9
+Feedforward excitation,20.0,source only,40,9,9,9,9
+Feedforward excitation,20.0,source only,60,9,9,9,9
+Feedforward excitation,20.0,source only,80,9,9,9,9
+Feedforward excitation,20.0,source only,100,9,9,9,9
+Feedforward excitation,20.0,source only,120,9,9,9,9
+Feedforward excitation,20.0,source only,140,9,9,9,9
+Feedforward excitation,20.0,source only,160,9,9,9,9
+Feedforward excitation,20.0,source only,180,9,9,9,9
+Feedforward excitation,20.0,dual drive,0,9,9,9,9
+Feedforward excitation,20.0,dual drive,20,9,9,9,9
+Feedforward excitation,20.0,dual drive,40,9,9,9,9
+Feedforward excitation,20.0,dual drive,60,9,9,9,9
+Feedforward excitation,20.0,dual drive,80,9,9,9,9
+Feedforward excitation,20.0,dual drive,100,9,9,9,9
+Feedforward excitation,20.0,dual drive,120,9,9,9,9
+Feedforward excitation,20.0,dual drive,140,9,9,9,9
+Feedforward excitation,20.0,dual drive,160,9,9,9,9
+Feedforward excitation,20.0,dual drive,180,9,9,9,9
+Feedforward inhibition,1.120473027229309,source only,0,0,0,0,0
+Feedforward inhibition,1.120473027229309,source only,20,0,0,0,0
+Feedforward inhibition,1.120473027229309,source only,40,1,1,0,0
+Feedforward inhibition,1.120473027229309,source only,60,0,0,0,0
+Feedforward inhibition,1.120473027229309,source only,80,0,0,0,0
+Feedforward inhibition,1.120473027229309,source only,100,0,0,0,0
+Feedforward inhibition,1.120473027229309,source only,120,1,1,0,0
+Feedforward inhibition,1.120473027229309,source only,140,1,1,0,0
+Feedforward inhibition,1.120473027229309,source only,160,0,0,0,0
+Feedforward inhibition,1.120473027229309,source only,180,1,1,0,0
+Feedforward inhibition,1.120473027229309,dual drive,0,0,0,0,0
+Feedforward inhibition,1.120473027229309,dual drive,20,0,0,0,0
+Feedforward inhibition,1.120473027229309,dual drive,40,1,1,0,0
+Feedforward inhibition,1.120473027229309,dual drive,60,0,0,0,0
+Feedforward inhibition,1.120473027229309,dual drive,80,0,0,1,1
+Feedforward inhibition,1.120473027229309,dual drive,100,0,0,0,0
+Feedforward inhibition,1.120473027229309,dual drive,120,1,1,0,0
+Feedforward inhibition,1.120473027229309,dual drive,140,1,1,0,0
+Feedforward inhibition,1.120473027229309,dual drive,160,0,0,0,0
+Feedforward inhibition,1.120473027229309,dual drive,180,1,1,0,0
+Feedforward inhibition,2.240946054458618,source only,0,0,0,0,0
+Feedforward inhibition,2.240946054458618,source only,20,1,1,0,0
+Feedforward inhibition,2.240946054458618,source only,40,1,1,0,0
+Feedforward inhibition,2.240946054458618,source only,60,1,1,0,0
+Feedforward inhibition,2.240946054458618,source only,80,1,1,0,0
+Feedforward inhibition,2.240946054458618,source only,100,1,1,0,0
+Feedforward inhibition,2.240946054458618,source only,120,1,1,0,0
+Feedforward inhibition,2.240946054458618,source only,140,1,1,0,0
+Feedforward inhibition,2.240946054458618,source only,160,0,0,0,0
+Feedforward inhibition,2.240946054458618,source only,180,1,1,0,0
+Feedforward inhibition,2.240946054458618,dual drive,0,0,0,1,1
+Feedforward inhibition,2.240946054458618,dual drive,20,1,1,0,0
+Feedforward inhibition,2.240946054458618,dual drive,40,1,1,0,0
+Feedforward inhibition,2.240946054458618,dual drive,60,1,1,0,0
+Feedforward inhibition,2.240946054458618,dual drive,80,1,1,1,1
+Feedforward inhibition,2.240946054458618,dual drive,100,1,1,1,1
+Feedforward inhibition,2.240946054458618,dual drive,120,1,1,1,1
+Feedforward inhibition,2.240946054458618,dual drive,140,1,1,0,0
+Feedforward inhibition,2.240946054458618,dual drive,160,0,0,0,0
+Feedforward inhibition,2.240946054458618,dual drive,180,1,1,0,0
+Feedforward inhibition,4.481892108917236,source only,0,1,1,0,0
+Feedforward inhibition,4.481892108917236,source only,20,1,1,0,0
+Feedforward inhibition,4.481892108917236,source only,40,2,2,0,0
+Feedforward inhibition,4.481892108917236,source only,60,1,1,0,0
+Feedforward inhibition,4.481892108917236,source only,80,1,1,0,0
+Feedforward inhibition,4.481892108917236,source only,100,1,1,0,0
+Feedforward inhibition,4.481892108917236,source only,120,6,6,0,0
+Feedforward inhibition,4.481892108917236,source only,140,1,1,0,0
+Feedforward inhibition,4.481892108917236,source only,160,1,1,0,0
+Feedforward inhibition,4.481892108917236,source only,180,6,6,0,0
+Feedforward inhibition,4.481892108917236,dual drive,0,1,1,1,1
+Feedforward inhibition,4.481892108917236,dual drive,20,1,1,1,1
+Feedforward inhibition,4.481892108917236,dual drive,40,2,2,1,1
+Feedforward inhibition,4.481892108917236,dual drive,60,1,1,1,1
+Feedforward inhibition,4.481892108917236,dual drive,80,1,1,1,1
+Feedforward inhibition,4.481892108917236,dual drive,100,1,1,1,1
+Feedforward inhibition,4.481892108917236,dual drive,120,6,6,1,1
+Feedforward inhibition,4.481892108917236,dual drive,140,1,1,1,1
+Feedforward inhibition,4.481892108917236,dual drive,160,1,1,1,1
+Feedforward inhibition,4.481892108917236,dual drive,180,6,6,1,1
+Feedforward inhibition,6.7228381633758545,source only,0,1,1,0,0
+Feedforward inhibition,6.7228381633758545,source only,20,6,6,0,0
+Feedforward inhibition,6.7228381633758545,source only,40,7,7,0,0
+Feedforward inhibition,6.7228381633758545,source only,60,7,7,0,0
+Feedforward inhibition,6.7228381633758545,source only,80,6,6,0,0
+Feedforward inhibition,6.7228381633758545,source only,100,6,6,0,0
+Feedforward inhibition,6.7228381633758545,source only,120,7,7,0,0
+Feedforward inhibition,6.7228381633758545,source only,140,7,7,0,0
+Feedforward inhibition,6.7228381633758545,source only,160,1,1,0,0
+Feedforward inhibition,6.7228381633758545,source only,180,7,7,0,0
+Feedforward inhibition,6.7228381633758545,dual drive,0,1,1,1,1
+Feedforward inhibition,6.7228381633758545,dual drive,20,6,6,1,1
+Feedforward inhibition,6.7228381633758545,dual drive,40,7,7,1,1
+Feedforward inhibition,6.7228381633758545,dual drive,60,7,7,1,1
+Feedforward inhibition,6.7228381633758545,dual drive,80,6,6,3,3
+Feedforward inhibition,6.7228381633758545,dual drive,100,6,6,1,1
+Feedforward inhibition,6.7228381633758545,dual drive,120,7,7,1,1
+Feedforward inhibition,6.7228381633758545,dual drive,140,7,7,1,1
+Feedforward inhibition,6.7228381633758545,dual drive,160,1,1,1,1
+Feedforward inhibition,6.7228381633758545,dual drive,180,7,7,1,1
+Feedforward inhibition,10.0,source only,0,7,7,0,0
+Feedforward inhibition,10.0,source only,20,7,7,0,0
+Feedforward inhibition,10.0,source only,40,8,8,0,0
+Feedforward inhibition,10.0,source only,60,7,7,0,0
+Feedforward inhibition,10.0,source only,80,7,7,0,0
+Feedforward inhibition,10.0,source only,100,7,7,0,0
+Feedforward inhibition,10.0,source only,120,8,8,0,0
+Feedforward inhibition,10.0,source only,140,8,8,0,0
+Feedforward inhibition,10.0,source only,160,7,7,0,0
+Feedforward inhibition,10.0,source only,180,8,8,0,0
+Feedforward inhibition,10.0,dual drive,0,7,7,1,1
+Feedforward inhibition,10.0,dual drive,20,7,7,1,1
+Feedforward inhibition,10.0,dual drive,40,8,8,1,1
+Feedforward inhibition,10.0,dual drive,60,7,7,1,1
+Feedforward inhibition,10.0,dual drive,80,7,7,4,4
+Feedforward inhibition,10.0,dual drive,100,7,7,1,1
+Feedforward inhibition,10.0,dual drive,120,8,8,1,1
+Feedforward inhibition,10.0,dual drive,140,8,8,1,1
+Feedforward inhibition,10.0,dual drive,160,7,7,1,1
+Feedforward inhibition,10.0,dual drive,180,8,8,1,1
+Feedforward inhibition,20.0,source only,0,9,9,0,0
+Feedforward inhibition,20.0,source only,20,9,9,0,0
+Feedforward inhibition,20.0,source only,40,9,9,0,0
+Feedforward inhibition,20.0,source only,60,9,9,0,0
+Feedforward inhibition,20.0,source only,80,9,9,0,0
+Feedforward inhibition,20.0,source only,100,9,9,0,0
+Feedforward inhibition,20.0,source only,120,9,9,0,0
+Feedforward inhibition,20.0,source only,140,9,9,0,0
+Feedforward inhibition,20.0,source only,160,9,9,0,0
+Feedforward inhibition,20.0,source only,180,9,9,0,0
+Feedforward inhibition,20.0,dual drive,0,9,9,5,5
+Feedforward inhibition,20.0,dual drive,20,9,9,5,5
+Feedforward inhibition,20.0,dual drive,40,9,9,5,5
+Feedforward inhibition,20.0,dual drive,60,9,9,5,5
+Feedforward inhibition,20.0,dual drive,80,9,9,5,5
+Feedforward inhibition,20.0,dual drive,100,9,9,5,5
+Feedforward inhibition,20.0,dual drive,120,9,9,5,5
+Feedforward inhibition,20.0,dual drive,140,9,9,5,5
+Feedforward inhibition,20.0,dual drive,160,9,9,5,5
+Feedforward inhibition,20.0,dual drive,180,9,9,5,5
+Feedback inhibition,1.120473027229309,source only,0,0,0,0,0
+Feedback inhibition,1.120473027229309,source only,20,0,0,0,0
+Feedback inhibition,1.120473027229309,source only,40,1,1,1,1
+Feedback inhibition,1.120473027229309,source only,60,0,0,0,0
+Feedback inhibition,1.120473027229309,source only,80,0,0,0,0
+Feedback inhibition,1.120473027229309,source only,100,0,0,0,0
+Feedback inhibition,1.120473027229309,source only,120,1,1,1,1
+Feedback inhibition,1.120473027229309,source only,140,1,1,1,1
+Feedback inhibition,1.120473027229309,source only,160,0,0,0,0
+Feedback inhibition,1.120473027229309,source only,180,1,1,1,1
+Feedback inhibition,1.120473027229309,dual drive,0,0,0,0,0
+Feedback inhibition,1.120473027229309,dual drive,20,0,0,0,0
+Feedback inhibition,1.120473027229309,dual drive,40,1,1,1,1
+Feedback inhibition,1.120473027229309,dual drive,60,0,0,0,0
+Feedback inhibition,1.120473027229309,dual drive,80,0,0,1,1
+Feedback inhibition,1.120473027229309,dual drive,100,0,0,0,0
+Feedback inhibition,1.120473027229309,dual drive,120,1,1,1,1
+Feedback inhibition,1.120473027229309,dual drive,140,1,1,1,1
+Feedback inhibition,1.120473027229309,dual drive,160,0,0,0,0
+Feedback inhibition,1.120473027229309,dual drive,180,1,1,1,1
+Feedback inhibition,2.240946054458618,source only,0,0,0,0,0
+Feedback inhibition,2.240946054458618,source only,20,1,1,1,1
+Feedback inhibition,2.240946054458618,source only,40,1,1,1,1
+Feedback inhibition,2.240946054458618,source only,60,1,1,1,1
+Feedback inhibition,2.240946054458618,source only,80,1,1,1,1
+Feedback inhibition,2.240946054458618,source only,100,1,1,1,1
+Feedback inhibition,2.240946054458618,source only,120,1,1,1,1
+Feedback inhibition,2.240946054458618,source only,140,1,1,1,1
+Feedback inhibition,2.240946054458618,source only,160,0,0,0,0
+Feedback inhibition,2.240946054458618,source only,180,1,1,1,1
+Feedback inhibition,2.240946054458618,dual drive,0,0,0,1,1
+Feedback inhibition,2.240946054458618,dual drive,20,1,1,1,1
+Feedback inhibition,2.240946054458618,dual drive,40,1,1,1,1
+Feedback inhibition,2.240946054458618,dual drive,60,1,1,1,1
+Feedback inhibition,2.240946054458618,dual drive,80,1,1,1,1
+Feedback inhibition,2.240946054458618,dual drive,100,1,1,1,1
+Feedback inhibition,2.240946054458618,dual drive,120,1,1,1,1
+Feedback inhibition,2.240946054458618,dual drive,140,1,1,1,1
+Feedback inhibition,2.240946054458618,dual drive,160,0,0,0,0
+Feedback inhibition,2.240946054458618,dual drive,180,1,1,1,1
+Feedback inhibition,4.481892108917236,source only,0,1,1,1,1
+Feedback inhibition,4.481892108917236,source only,20,1,1,1,1
+Feedback inhibition,4.481892108917236,source only,40,1,1,1,1
+Feedback inhibition,4.481892108917236,source only,60,1,1,1,1
+Feedback inhibition,4.481892108917236,source only,80,1,1,1,1
+Feedback inhibition,4.481892108917236,source only,100,1,1,1,1
+Feedback inhibition,4.481892108917236,source only,120,1,1,1,1
+Feedback inhibition,4.481892108917236,source only,140,1,1,1,1
+Feedback inhibition,4.481892108917236,source only,160,1,1,1,1
+Feedback inhibition,4.481892108917236,source only,180,1,1,1,1
+Feedback inhibition,4.481892108917236,dual drive,0,1,1,1,1
+Feedback inhibition,4.481892108917236,dual drive,20,1,1,1,1
+Feedback inhibition,4.481892108917236,dual drive,40,1,1,1,1
+Feedback inhibition,4.481892108917236,dual drive,60,1,1,1,1
+Feedback inhibition,4.481892108917236,dual drive,80,1,1,1,1
+Feedback inhibition,4.481892108917236,dual drive,100,1,1,1,1
+Feedback inhibition,4.481892108917236,dual drive,120,1,1,1,1
+Feedback inhibition,4.481892108917236,dual drive,140,1,1,1,1
+Feedback inhibition,4.481892108917236,dual drive,160,1,1,1,1
+Feedback inhibition,4.481892108917236,dual drive,180,1,1,1,1
+Feedback inhibition,6.7228381633758545,source only,0,1,1,1,1
+Feedback inhibition,6.7228381633758545,source only,20,1,1,1,1
+Feedback inhibition,6.7228381633758545,source only,40,1,1,1,1
+Feedback inhibition,6.7228381633758545,source only,60,1,1,1,1
+Feedback inhibition,6.7228381633758545,source only,80,1,1,1,1
+Feedback inhibition,6.7228381633758545,source only,100,1,1,1,1
+Feedback inhibition,6.7228381633758545,source only,120,5,5,5,5
+Feedback inhibition,6.7228381633758545,source only,140,1,1,1,1
+Feedback inhibition,6.7228381633758545,source only,160,1,1,1,1
+Feedback inhibition,6.7228381633758545,source only,180,3,3,3,3
+Feedback inhibition,6.7228381633758545,dual drive,0,1,1,1,1
+Feedback inhibition,6.7228381633758545,dual drive,20,1,1,1,1
+Feedback inhibition,6.7228381633758545,dual drive,40,1,1,1,1
+Feedback inhibition,6.7228381633758545,dual drive,60,1,1,1,1
+Feedback inhibition,6.7228381633758545,dual drive,80,1,1,1,1
+Feedback inhibition,6.7228381633758545,dual drive,100,1,1,1,1
+Feedback inhibition,6.7228381633758545,dual drive,120,5,5,5,5
+Feedback inhibition,6.7228381633758545,dual drive,140,1,1,1,1
+Feedback inhibition,6.7228381633758545,dual drive,160,1,1,1,1
+Feedback inhibition,6.7228381633758545,dual drive,180,3,3,3,3
+Feedback inhibition,10.0,source only,0,5,5,5,5
+Feedback inhibition,10.0,source only,20,5,5,5,5
+Feedback inhibition,10.0,source only,40,5,5,5,5
+Feedback inhibition,10.0,source only,60,5,5,5,5
+Feedback inhibition,10.0,source only,80,5,5,5,5
+Feedback inhibition,10.0,source only,100,5,5,5,5
+Feedback inhibition,10.0,source only,120,6,6,5,5
+Feedback inhibition,10.0,source only,140,5,5,5,5
+Feedback inhibition,10.0,source only,160,5,5,5,5
+Feedback inhibition,10.0,source only,180,5,5,5,5
+Feedback inhibition,10.0,dual drive,0,5,5,5,5
+Feedback inhibition,10.0,dual drive,20,5,5,5,5
+Feedback inhibition,10.0,dual drive,40,5,5,5,5
+Feedback inhibition,10.0,dual drive,60,5,5,5,5
+Feedback inhibition,10.0,dual drive,80,2,2,7,7
+Feedback inhibition,10.0,dual drive,100,5,5,5,5
+Feedback inhibition,10.0,dual drive,120,6,6,5,5
+Feedback inhibition,10.0,dual drive,140,5,5,5,5
+Feedback inhibition,10.0,dual drive,160,5,5,5,5
+Feedback inhibition,10.0,dual drive,180,6,6,5,5
+Feedback inhibition,20.0,source only,0,7,7,6,6
+Feedback inhibition,20.0,source only,20,7,7,6,6
+Feedback inhibition,20.0,source only,40,7,7,7,7
+Feedback inhibition,20.0,source only,60,7,7,7,7
+Feedback inhibition,20.0,source only,80,7,7,7,7
+Feedback inhibition,20.0,source only,100,7,7,6,6
+Feedback inhibition,20.0,source only,120,7,7,7,7
+Feedback inhibition,20.0,source only,140,7,7,7,7
+Feedback inhibition,20.0,source only,160,7,7,6,6
+Feedback inhibition,20.0,source only,180,7,7,7,7
+Feedback inhibition,20.0,dual drive,0,7,7,7,7
+Feedback inhibition,20.0,dual drive,20,7,7,7,7
+Feedback inhibition,20.0,dual drive,40,7,7,7,7
+Feedback inhibition,20.0,dual drive,60,7,7,7,7
+Feedback inhibition,20.0,dual drive,80,6,6,8,8
+Feedback inhibition,20.0,dual drive,100,7,7,7,7
+Feedback inhibition,20.0,dual drive,120,7,7,7,7
+Feedback inhibition,20.0,dual drive,140,7,7,7,7
+Feedback inhibition,20.0,dual drive,160,7,7,7,7
+Feedback inhibition,20.0,dual drive,180,7,7,7,7

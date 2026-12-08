@@ -1,0 +1,13 @@
+motif,source,target,sign
+Uncoupled,1,2,0
+Uncoupled,2,1,0
+Mutual excitation,1,2,1
+Mutual excitation,2,1,1
+Mutual inhibition,1,2,-1
+Mutual inhibition,2,1,-1
+Feedforward excitation,1,2,1
+Feedforward excitation,2,1,0
+Feedforward inhibition,1,2,-1
+Feedforward inhibition,2,1,0
+Feedback inhibition,1,2,1
+Feedback inhibition,2,1,-1

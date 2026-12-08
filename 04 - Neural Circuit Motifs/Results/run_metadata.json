@@ -1,0 +1,14 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "seed": 2026,
+  "dt_ms": 0.02,
+  "reliability_dt_ms": 0.04,
+  "synapse": "event-driven exponential; delayed arrivals rounded up",
+  "current_variability_SD_uA_cm2": 1.0,
+  "trials_per_condition": 200,
+  "dual_target_uA_cm2": 8.0,
+  "validation_passed": 68,
+  "validation_total": 68
+}

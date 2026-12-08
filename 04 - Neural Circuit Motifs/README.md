@@ -46,6 +46,8 @@ Responses to steps of different widths and trains of pulses. [PDF](Figures/05_Te
 
 Comparison of fixed-step and adaptive integration. [PDF](Figures/06_Numerical_Validation.pdf).
 
+The [Results](Results) directory contains the CSV tables and run metadata from a rerun of the notebook. Vector versions of all six figures are available in [Figures](Figures).
+
 ## Running the notebook
 
 Install the Python dependencies with `pip install -r requirements.txt` and run the notebook in Jupyter or Google Colab. The notebook saves its figures and numerical results to the output directory.

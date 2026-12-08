@@ -1,0 +1,69 @@
+test,passed
+rest equilibrium,True
+m rate at singularity,True
+n rate at singularity,True
+zero-current equilibrium,True
+uncoupled target silent,True
+threshold bracket,True
+inhibitory target silent without drive,True
+Feedforward excitation source unchanged,True
+Feedforward inhibition source unchanged,True
+Uncoupled finite state,True
+Uncoupled gate bounds,True
+Uncoupled nonnegative conductance,True
+Uncoupled causal arrivals,True
+Uncoupled reliability grid baseline counts,True
+Mutual excitation finite state,True
+Mutual excitation gate bounds,True
+Mutual excitation nonnegative conductance,True
+Mutual excitation causal arrivals,True
+Mutual excitation reliability grid baseline counts,True
+Mutual inhibition finite state,True
+Mutual inhibition gate bounds,True
+Mutual inhibition nonnegative conductance,True
+Mutual inhibition causal arrivals,True
+Mutual inhibition reliability grid baseline counts,True
+Feedforward excitation finite state,True
+Feedforward excitation gate bounds,True
+Feedforward excitation nonnegative conductance,True
+Feedforward excitation causal arrivals,True
+Feedforward excitation reliability grid baseline counts,True
+Feedforward inhibition finite state,True
+Feedforward inhibition gate bounds,True
+Feedforward inhibition nonnegative conductance,True
+Feedforward inhibition causal arrivals,True
+Feedforward inhibition reliability grid baseline counts,True
+Feedback inhibition finite state,True
+Feedback inhibition gate bounds,True
+Feedback inhibition nonnegative conductance,True
+Feedback inhibition causal arrivals,True
+Feedback inhibition reliability grid baseline counts,True
+first excitatory conductance jump,True
+exponential synaptic decay,True
+arrival delay quantization,True
+identical uncoupled drive correlation,True
+identical uncoupled coincidence,True
+unequal uncoupled drive reduces coincidence,True
+unequal uncoupled drive reduces count correlation,True
+Uncoupled reference spike count,True
+Uncoupled reduced RMS error,True
+Uncoupled reference spike timing,True
+Feedforward excitation reference spike count,True
+Feedforward excitation reduced RMS error,True
+Feedforward excitation reference spike timing,True
+Feedforward inhibition reference spike count,True
+Feedforward inhibition reduced RMS error,True
+Feedforward inhibition reference spike timing,True
+Mutual excitation recurrent reference counts (0.02 ms),True
+Mutual excitation recurrent reference timing (0.02 ms),True
+Mutual excitation recurrent reference counts (0.005 ms),True
+Mutual excitation recurrent reference timing (0.005 ms),True
+Mutual inhibition recurrent reference counts (0.02 ms),True
+Mutual inhibition recurrent reference timing (0.02 ms),True
+Mutual inhibition recurrent reference counts (0.005 ms),True
+Mutual inhibition recurrent reference timing (0.005 ms),True
+Feedback inhibition recurrent reference counts (0.02 ms),True
+Feedback inhibition recurrent reference timing (0.02 ms),True
+Feedback inhibition recurrent reference counts (0.005 ms),True
+Feedback inhibition recurrent reference timing (0.005 ms),True
+reliability binary agreement across steps,True
