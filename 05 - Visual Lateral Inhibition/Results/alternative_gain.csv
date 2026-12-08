@@ -1,0 +1,3 @@
+initialization,iterations,residual,energy,mean_Hz,max_Hz,saturated_cells,energy_nonincreasing
+Zero,2630,0.0,-259.3683500420657,8.0,100.0,8,True
+Perturbed,2038,0.0,-257.8700677771203,8.0,100.0,8,True

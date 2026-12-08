@@ -1,0 +1,15 @@
+parameter,value
+N,100.0
+spacing_um,50.0
+array_length_um,5000.0
+center_amplitude,1.0
+surround_amplitude,0.8
+center_sigma_um,50.0
+surround_sigma_um,150.0
+threshold,0.5
+gain_divisor,5.0
+max_rate_Hz,100.0
+fine_spacing_um,2.5
+grating_mean,0.85
+grating_amplitude,0.05
+fixed_point_tolerance,1e-11

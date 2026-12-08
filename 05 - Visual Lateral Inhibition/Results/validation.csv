@@ -1,0 +1,40 @@
+test,passed,detail
+Weight symmetry,True,
+Diagonal convention,True,
+Primary contraction,True,0.6971376464582925
+Center-only contraction,True,
+Positive definite quadratic,True,
+Zero input,True,
+Alternative noncontractive mode,True,7.563352892025019
+edge_0.50 quadratic minimization,True,"error=7.15e-10, projected residual=8.22e-10, solver status=0"
+edge_0.50 initialization invariance,True,0.0
+edge_1.00 quadratic minimization,True,"error=2.59e-10, projected residual=2.27e-10, solver status=0"
+edge_1.00 initialization invariance,True,0.0
+ramp_200 quadratic minimization,True,"error=3.52e-10, projected residual=5.57e-10, solver status=0"
+ramp_200 initialization invariance,True,0.0
+ramp_800 quadratic minimization,True,"error=3.15e-10, projected residual=4.79e-10, solver status=0"
+ramp_800 initialization invariance,True,0.0
+bar_100 quadratic minimization,True,"error=9.82e-14, projected residual=1.39e-17, solver status=0"
+bar_100 initialization invariance,True,0.0
+bar_1000 quadratic minimization,True,"error=1.57e-10, projected residual=1.19e-10, solver status=0"
+bar_1000 initialization invariance,True,0.0
+grating_0.0140_0.00 quadratic minimization,True,"error=1.13e-09, projected residual=1.62e-09, solver status=0"
+grating_0.0140_0.00 initialization invariance,True,0.0
+Primary rates finite,True,366
+Primary rates within bounds,True,366
+All primary residuals,True,6.839147304038562e-12
+Uncoupled analytical response,True,
+Alias folding,True,
+DC alias undefined,True,
+Fine-grid active range,True,
+Fine-grid residuals,True,5.086313314972557e-12
+Fourier prediction,True,2.989414271681312e-12
+Gain prediction,True,
+DC attenuation,True,0.5875938086600724
+Finite-frequency enhancement,True,1.4357311548980993
+Direct high-frequency limit,True,
+Edge enhancement,True,
+Ramp bright overshoot,True,
+Ramp dark undershoot,True,
+Alternative stationarity,True,0.0
+Alternative energy descent,True,

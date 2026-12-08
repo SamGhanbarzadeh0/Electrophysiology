@@ -22,7 +22,7 @@ Six elementary two-neuron circuits are considered within the Hodgkin–Huxley fr
 
 **[05 - Visual Lateral Inhibition](05%20-%20Visual%20Lateral%20Inhibition)**
 
-A one-dimensional neuronal array with difference-of-Gaussians connectivity provides a model of early visual processing. The analysis concerns edge enhancement, Mach bands, contrast sensitivity and spatial frequency selectivity.
+A one-dimensional rate network with Gaussian excitatory and inhibitory coupling is used to examine edge contrast, Mach bands, and spatial frequency selectivity. The simulations compare uncoupled, center-only, and center-surround networks, with a finer spatial lattice for the grating analysis.
 
 **[06 - Auditory Frequency Tuning](06%20-%20Auditory%20Frequency%20Tuning)**
 
@@ -40,4 +40,4 @@ A minimal two-neuron model of associative learning under a bounded Hebbian plast
 
 A recurrent network of adaptive exponential integrate-and-fire neurons is used to study the relationship between excitation–inhibition balance, bistability and seizure-like synchronisation. The project also considers the effects of external perturbations on the onset and suppression of synchronous activity.
 
-Projects 01-04 include executed simulation notebooks and figures. The remaining projects will be added as their files are reviewed.
+Projects 01-05 include executed simulation notebooks and figures. The remaining projects will be added as their files are reviewed.

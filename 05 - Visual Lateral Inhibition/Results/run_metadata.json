@@ -1,0 +1,16 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "figures": [
+    "01_Network_and_Receptive_Field",
+    "02_Edges_and_Contrast",
+    "03_Ramps_and_Mach_Bands",
+    "04_Bar_Width_Selectivity",
+    "05_Spatial_Frequency_and_Aliasing",
+    "06_Stability_and_Validation"
+  ],
+  "tests_passed": 39,
+  "tests_total": 39,
+  "elapsed_seconds": 32.423
+}
