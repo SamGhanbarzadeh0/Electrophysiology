@@ -1,0 +1,52 @@
+test,passed
+Kernel onset,True
+Finite kernels,True
+Unit CF gain,True
+Peak within 1% of CF,True
+ERB agreement within 3%,True
+Finite Q10,True
+Positive bandwidths,True
+Steady RMS,True
+Nonnegative drive,True
+Rest,True
+No silent firing,True
+Reset,True
+Refractory separation,True
+All pure tones represented,True
+All channels active,True
+Median place error under 120 cents,True
+Two-tone low and high responses,True
+Continuous response error < 0.1 dB,True
+Exact passive RC,True
+First spike within one bin,True
+On-CF rate stable at 8 kHz,True
+Channel 01 threshold bracket,True
+Channel 02 threshold bracket,True
+Channel 03 threshold bracket,True
+Channel 04 threshold bracket,True
+Channel 05 threshold bracket,True
+Channel 06 threshold bracket,True
+Channel 07 threshold bracket,True
+Channel 08 threshold bracket,True
+Channel 09 threshold bracket,True
+Channel 10 threshold bracket,True
+Channel 11 threshold bracket,True
+Channel 12 threshold bracket,True
+Channel 13 threshold bracket,True
+Channel 14 threshold bracket,True
+Channel 15 threshold bracket,True
+Channel 16 threshold bracket,True
+Channel 17 threshold bracket,True
+Channel 18 threshold bracket,True
+Channel 19 threshold bracket,True
+Channel 20 threshold bracket,True
+Channel 21 threshold bracket,True
+Channel 22 threshold bracket,True
+Channel 23 threshold bracket,True
+Channel 24 threshold bracket,True
+Channel 25 threshold bracket,True
+Channel 26 threshold bracket,True
+Channel 27 threshold bracket,True
+Channel 28 threshold bracket,True
+Channel 29 threshold bracket,True
+Channel 30 threshold bracket,True

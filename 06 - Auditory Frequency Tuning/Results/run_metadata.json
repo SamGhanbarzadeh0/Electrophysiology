@@ -1,0 +1,19 @@
+{
+  "audio_fs_Hz": 32000,
+  "neural_fs_Hz": 4000,
+  "IHC_cutoff_Hz": 500.0,
+  "drive_gain_mV": 30.0,
+  "speech_source": "eSpeak synthesized: Neural coding of sound",
+  "complex_stimuli": [
+    "Two tones (500, 2000 Hz)",
+    "C-major triad (C4, E4, G4)",
+    "Synthesized speech"
+  ],
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.8",
+  "validation_passed": 51,
+  "validation_total": 51
+}

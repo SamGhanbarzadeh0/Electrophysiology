@@ -26,7 +26,7 @@ A one-dimensional rate network with Gaussian excitatory and inhibitory coupling 
 
 **[06 - Auditory Frequency Tuning](06%20-%20Auditory%20Frequency%20Tuning)**
 
-Cochlear frequency selectivity is approximated by a gammatone filter bank coupled to integrate-and-fire neurons. Responses to pure tones, speech and musical stimuli are used to investigate tonotopic organisation and the representation of acoustic information through population activity.
+A bank of 30 fourth-order gammatone filters drives leaky integrate-and-fire neurons through envelope-based transduction. The simulations examine auditory tuning, place coding across 313 pure-tone frequencies, and population responses to two tones, a musical chord, and synthesized speech.
 
 **[07 - Mechanoreceptor Adaptation](07%20-%20Mechanoreceptor%20Adaptation)**
 
@@ -40,4 +40,4 @@ A minimal two-neuron model of associative learning under a bounded Hebbian plast
 
 A recurrent network of adaptive exponential integrate-and-fire neurons is used to study the relationship between excitation–inhibition balance, bistability and seizure-like synchronisation. The project also considers the effects of external perturbations on the onset and suppression of synchronous activity.
 
-Projects 01-05 include executed simulation notebooks and figures. The remaining projects will be added as their files are reviewed.
+Projects 01-06 include executed simulation notebooks and figures. The remaining projects will be added as their files are reviewed.

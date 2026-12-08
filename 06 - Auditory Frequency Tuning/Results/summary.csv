@@ -1,0 +1,10 @@
+metric,value
+Channels,30.0
+Pure-tone frequencies,313.0
+Filter Q10 minimum,2.40415924723775
+Filter Q10 maximum,5.009832738013916
+Neural Q10 minimum,2.3845488299480326
+Neural Q10 maximum,5.050034120422784
+Median absolute place error (cents),52.15602557539475
+Active pure tones,313.0
+Maximum filter magnitude error (dB),0.0005923973088641787
