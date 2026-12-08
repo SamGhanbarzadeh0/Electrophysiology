@@ -1,53 +1,53 @@
 # Hebbian Learning and Associative Conditioning
 
-I use a two-neuron rate model to examine associative learning through a bounded Hebbian rule. The simulations compare paired and unpaired stimuli, a fixed-weight control, and a longer stimulus gap.
+A two-neuron rate model with a bounded Hebbian synapse. I compare paired and unpaired stimulation to examine how coincident neural activity changes synaptic strength and the response to a conditioned stimulus (CS).
 
-[Open the executed notebook](Notebooks/08-Hebbian-Learning-and-Associative-Conditioning.ipynb)
+[Executed notebook](Notebooks/08-Hebbian-Learning-and-Associative-Conditioning.ipynb)
 
 ## Results
 
 ### Stimulus timing
 
-![Stimulus timing](Figures/01_Experimental_Protocol.png)
+![Paired and unpaired stimulation protocols](Figures/01_Experimental_Protocol.png)
 
-The paired inputs overlap for 150 ms; the unpaired US begins 1 s after CS onset. Both protocols include a 2 s intertrial interval.
+The conditioned and unconditioned inputs overlap for 150 ms during paired training. In the unpaired condition, their onsets are separated by 1 s.
 
 ### Firing-rate dynamics
 
-![Firing-rate dynamics](Figures/02_Rate_Dynamics.png)
+![Presynaptic and postsynaptic rate trajectories](Figures/02_Rate_Dynamics.png)
 
-Presynaptic and postsynaptic responses on the first and last training trials. Overlapping activity during paired training strengthens the excitatory connection.
+The first and last training trials show how the postsynaptic response develops as the excitatory synapse strengthens. Responses in the unpaired condition change very little over training.
 
 ### Synaptic weight and coactivity
 
-![Synaptic weight and coactivity](Figures/03_Learning_Trajectories.png)
+![Weight evolution and Hebbian coactivity](Figures/03_Learning_Trajectories.png)
 
-The paired weight increases from 0.100 to 0.9524 over 200 trials and crosses the finite-pulse threshold after trial 98. The unpaired and frozen weights stay near 0.100.
+Over 200 paired trials, the weight increases from 0.100 to 0.9524 and crosses the finite-pulse threshold at trial 98. The unpaired and fixed-weight controls remain near their initial values.
 
 ### Conditioned response
 
-![Conditioned response](Figures/04_Conditioning_Probes.png)
+![CS-only and US-only responses](Figures/04_Conditioning_Probes.png)
 
-After paired training, the CS alone elicits a postsynaptic peak of 3.798 Hz. The initial, unpaired, and frozen CS-only responses remain silent; the US-only trace provides the unconditioned response.
+After paired training, the CS alone produces a postsynaptic peak of 3.798 Hz. The corresponding response is absent before training and after the unpaired and fixed-weight protocols.
 
 ### Rate and spike-count correlations
 
-![Rate and spike-count correlations](Figures/05_Activity_Correlation.png)
+![Rate and synthetic spike-count correlations](Figures/05_Activity_Correlation.png)
 
-At 20 ms bin width, paired rate and synthetic spike-count correlations are 0.854 and 0.127, respectively. The raster and bin-width comparison illustrate how a Poisson readout changes the measured correlation.
+With 20 ms bins, the paired rate correlation is 0.854, while the mean correlation of the synthetic Poisson spike counts is 0.127. The rate correlation rises by only 0.0054 relative to the fixed-weight control despite the substantial increase in synaptic strength.
 
 ### Learning rate and stimulus lag
 
-![Learning rate and stimulus lag](Figures/06_Parameter_Sensitivity.png)
+![Sensitivity to stimulus lag and learning rate](Figures/06_Parameter_Sensitivity.png)
 
-The final weight and CS-only peak are evaluated across eight onset lags and four learning rates. Longer lags reduce the overlap available to drive potentiation.
+The parameter sweep covers eight onset lags and five learning rates. Longer lags generally reduce potentiation; increasing the learning rate allows some intermediate lags to produce a conditioned response.
 
-The [Results](Results) directory contains the numerical tables, time-step comparisons, and simulation parameters. All 33 numerical checks pass.
+The [results](Results) include the trialwise measurements, parameter sweep, and numerical comparisons. The figures are also available in PDF and SVG format in [Figures](Figures).
 
 ## Running the notebook
 
-Install dependencies with `pip install -r requirements.txt` and run the notebook in Jupyter or Google Colab. The notebook also generates the compressed trajectory archive.
+Install the dependencies with `pip install -r requirements.txt` and run the notebook in Jupyter or Google Colab. The simulation also saves a compressed trajectory archive.
 
 ## Limitations
 
-The model describes a deterministic rate-dependent potentiation mechanism without depression or homeostasis. Synthetic Poisson spikes are sampled from the rate trajectories, and the plasticity rule itself has no dependence on individual spike times.
+The deterministic rate model includes bounded potentiation but no synaptic depression, extinction, or homeostatic mechanism. Synthetic spikes are generated from the rate trajectories; their timing plays no role in the learning rule. The parameter values are illustrative, and the sensitivity sweep uses a 2 ms integration step.
