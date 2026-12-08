@@ -46,7 +46,7 @@ Responses to steps of different widths and trains of pulses. [PDF](Figures/05_Te
 
 Comparison of fixed-step and adaptive integration. [PDF](Figures/06_Numerical_Validation.pdf).
 
-The [Results](Results) directory contains the CSV tables and run metadata from a rerun of the notebook. Vector versions of all six figures are available in [Figures](Figures).
+The [Results](Results) directory contains the CSV tables and run metadata from a rerun of the notebook. Vector versions of all six figures are available in [Figures](Figures). The 77 simulation arrays are stored in seven compressed NumPy archives under [Results/trajectories](Results/trajectories). Each archive can be opened with `numpy.load`; the archives have distinct array keys and can be combined to recover the full dataset.
 
 ## Running the notebook
 
