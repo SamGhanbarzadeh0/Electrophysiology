@@ -1,0 +1,5 @@
+condition,initial_weight,final_weight,delta_weight,pre_peak_Hz,post_peak_Hz,delta_peak_Hz,pre_area_expected_spikes,post_area_expected_spikes,total_coactivity_Hz2_s
+Paired,0.1,0.952362158738,0.852362158738,0,3.79822349544,3.79822349544,0,0.579867799842,5192.58792566
+Unpaired,0.1,0.10000000732,7.32033660078e-09,0,0,0,0,0,8.13325440031e-05
+Frozen,0.1,0.1,1.38777878078e-17,0,0,0,0,0,4217.61979519
+Gap control,0.1,0.100000000134,1.34028801946e-10,0,0,0,0,0,1.48965751146e-06
