@@ -1,0 +1,67 @@
+test,passed,value
+SA-I zero stimulus,True,None
+SA-I conductance nonnegative,True,None
+SA-I refractory interval,True,None
+SA-I event increment,True,3.8163916471489756e-17
+SA-I dynamic DC rejection,True,None
+SA-I analog filter agreement,True,4.047455859043647e-05
+SA-I exact adaptation recovery,True,None
+SA-I valid rate bounds,True,None
+SA-II zero stimulus,True,None
+SA-II conductance nonnegative,True,None
+SA-II refractory interval,True,None
+SA-II event increment,True,1.0234868508263162e-16
+SA-II dynamic DC rejection,True,None
+SA-II analog filter agreement,True,3.0569385212023126e-05
+SA-II exact adaptation recovery,True,None
+SA-II valid rate bounds,True,None
+RA zero stimulus,True,None
+RA conductance nonnegative,True,None
+RA refractory interval,True,None
+RA event increment,True,1.6653345369377348e-16
+RA dynamic DC rejection,True,None
+RA analog filter agreement,True,5.950499485803118e-05
+RA exact adaptation recovery,True,None
+RA valid rate bounds,True,None
+PC zero stimulus,True,None
+PC conductance nonnegative,True,None
+PC refractory interval,True,None
+PC event increment,True,5.551115123125783e-17
+PC dynamic DC rejection,True,None
+PC analog filter agreement,True,0.00010965185258537957
+PC exact adaptation recovery,True,None
+PC valid rate bounds,True,None
+SA-I step reference count,True,0
+SA-I step reference timing,True,0.4181575503395436
+SA-I vibration reference count,True,0
+SA-I vibration reference timing,True,0.022488356289812828
+SA-II step reference count,True,0
+SA-II step reference timing,True,0.22240733096916188
+SA-II vibration reference count,True,0
+RA step reference count,True,0
+RA step reference timing,True,0.2545035607914201
+RA vibration reference count,True,0
+RA vibration reference timing,True,0.02808715574187204
+PC step reference count,True,0
+PC step reference timing,True,0.007185085086369725
+PC vibration reference count,True,0
+PC vibration reference timing,True,0.026940379350378407
+PC step 0 Hz rate convergence,True,0.0
+PC vibration 250 Hz rate convergence,True,0.0
+PC vibration 500 Hz rate convergence,True,0.0
+RA step 0 Hz rate convergence,True,0.0
+RA vibration 20 Hz rate convergence,True,0.0
+RA vibration 500 Hz rate convergence,True,0.0
+SA-I step 0 Hz rate convergence,True,0.5
+SA-I vibration 20 Hz rate convergence,True,0.0
+SA-I vibration 500 Hz rate convergence,True,0.0
+SA-II step 0 Hz rate convergence,True,0.0
+SA-II vibration 20 Hz rate convergence,True,0.0
+SA-II vibration 500 Hz rate convergence,True,0.0
+all displacement profiles nonnegative,True,None
+SA-I sustained discharge,True,None
+SA-II sustained discharge,True,None
+RA late hold silence,True,None
+PC late hold silence,True,None
+SA-I mean indentation equals bias,True,None
+SA-II mean indentation equals bias,True,None

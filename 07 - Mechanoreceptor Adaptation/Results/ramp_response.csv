@@ -1,0 +1,5 @@
+receptor,rise_Hz,early_hold_Hz,late_hold_Hz,release_Hz,post_release_Hz
+SA-I,220.0,265.0,144.0,100.0,0.0
+SA-II,140.0,240.0,138.0,20.0,0.0
+RA,180.0,10.0,0.0,180.0,10.0
+PC,0.0,0.0,0.0,0.0,0.0

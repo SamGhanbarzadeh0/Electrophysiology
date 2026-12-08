@@ -1,0 +1,145 @@
+receptor,condition,stimulus,frequency_Hz,initial_Hz,late_Hz
+SA-I,full,ramp,,265.0,144.0
+SA-I,full,vibration,1.0,,5.0
+SA-I,full,vibration,5.0,,15.0
+SA-I,full,vibration,10.0,,13.0
+SA-I,full,vibration,20.0,,15.5
+SA-I,full,vibration,50.0,,0.0
+SA-I,full,vibration,100.0,,0.0
+SA-I,full,vibration,200.0,,0.0
+SA-I,full,vibration,250.0,,0.0
+SA-I,full,vibration,300.0,,0.0
+SA-I,full,vibration,400.0,,0.0
+SA-I,full,vibration,500.0,,0.0
+SA-I,no electrical adaptation,ramp,,290.0,270.0
+SA-I,no electrical adaptation,vibration,1.0,,13.0
+SA-I,no electrical adaptation,vibration,5.0,,25.0
+SA-I,no electrical adaptation,vibration,10.0,,20.0
+SA-I,no electrical adaptation,vibration,20.0,,20.0
+SA-I,no electrical adaptation,vibration,50.0,,0.0
+SA-I,no electrical adaptation,vibration,100.0,,0.0
+SA-I,no electrical adaptation,vibration,200.0,,0.0
+SA-I,no electrical adaptation,vibration,250.0,,0.0
+SA-I,no electrical adaptation,vibration,300.0,,0.0
+SA-I,no electrical adaptation,vibration,400.0,,0.0
+SA-I,no electrical adaptation,vibration,500.0,,0.0
+SA-I,static drive only,ramp,,185.0,142.0
+SA-I,static drive only,vibration,1.0,,2.0
+SA-I,static drive only,vibration,5.0,,2.5
+SA-I,static drive only,vibration,10.0,,0.0
+SA-I,static drive only,vibration,20.0,,0.0
+SA-I,static drive only,vibration,50.0,,0.0
+SA-I,static drive only,vibration,100.0,,0.0
+SA-I,static drive only,vibration,200.0,,0.0
+SA-I,static drive only,vibration,250.0,,0.0
+SA-I,static drive only,vibration,300.0,,0.0
+SA-I,static drive only,vibration,400.0,,0.0
+SA-I,static drive only,vibration,500.0,,0.0
+SA-II,full,ramp,,195.0,138.0
+SA-II,full,vibration,1.0,,1.0
+SA-II,full,vibration,5.0,,2.0
+SA-II,full,vibration,10.0,,0.0
+SA-II,full,vibration,20.0,,0.0
+SA-II,full,vibration,50.0,,0.0
+SA-II,full,vibration,100.0,,0.0
+SA-II,full,vibration,200.0,,0.0
+SA-II,full,vibration,250.0,,0.0
+SA-II,full,vibration,300.0,,0.0
+SA-II,full,vibration,400.0,,0.0
+SA-II,full,vibration,500.0,,0.0
+SA-II,no electrical adaptation,ramp,,205.0,256.0
+SA-II,no electrical adaptation,vibration,1.0,,3.0
+SA-II,no electrical adaptation,vibration,5.0,,5.0
+SA-II,no electrical adaptation,vibration,10.0,,0.0
+SA-II,no electrical adaptation,vibration,20.0,,0.0
+SA-II,no electrical adaptation,vibration,50.0,,0.0
+SA-II,no electrical adaptation,vibration,100.0,,0.0
+SA-II,no electrical adaptation,vibration,200.0,,0.0
+SA-II,no electrical adaptation,vibration,250.0,,0.0
+SA-II,no electrical adaptation,vibration,300.0,,0.0
+SA-II,no electrical adaptation,vibration,400.0,,0.0
+SA-II,no electrical adaptation,vibration,500.0,,0.0
+SA-II,static drive only,ramp,,195.0,148.0
+SA-II,static drive only,vibration,1.0,,2.0
+SA-II,static drive only,vibration,5.0,,2.5
+SA-II,static drive only,vibration,10.0,,0.0
+SA-II,static drive only,vibration,20.0,,0.0
+SA-II,static drive only,vibration,50.0,,0.0
+SA-II,static drive only,vibration,100.0,,0.0
+SA-II,static drive only,vibration,200.0,,0.0
+SA-II,static drive only,vibration,250.0,,0.0
+SA-II,static drive only,vibration,300.0,,0.0
+SA-II,static drive only,vibration,400.0,,0.0
+SA-II,static drive only,vibration,500.0,,0.0
+RA,full,ramp,,100.0,0.0
+RA,full,vibration,1.0,,0.0
+RA,full,vibration,5.0,,20.0
+RA,full,vibration,10.0,,25.0
+RA,full,vibration,20.0,,32.0
+RA,full,vibration,50.0,,16.5
+RA,full,vibration,100.0,,0.0
+RA,full,vibration,200.0,,0.0
+RA,full,vibration,250.0,,0.0
+RA,full,vibration,300.0,,0.0
+RA,full,vibration,400.0,,0.0
+RA,full,vibration,500.0,,0.0
+RA,no electrical adaptation,ramp,,175.0,0.0
+RA,no electrical adaptation,vibration,1.0,,0.0
+RA,no electrical adaptation,vibration,5.0,,40.0
+RA,no electrical adaptation,vibration,10.0,,60.0
+RA,no electrical adaptation,vibration,20.0,,60.0
+RA,no electrical adaptation,vibration,50.0,,50.0
+RA,no electrical adaptation,vibration,100.0,,0.0
+RA,no electrical adaptation,vibration,200.0,,0.0
+RA,no electrical adaptation,vibration,250.0,,0.0
+RA,no electrical adaptation,vibration,300.0,,0.0
+RA,no electrical adaptation,vibration,400.0,,0.0
+RA,no electrical adaptation,vibration,500.0,,0.0
+RA,static drive only,ramp,,125.0,146.0
+RA,static drive only,vibration,1.0,,1.0
+RA,static drive only,vibration,5.0,,5.0
+RA,static drive only,vibration,10.0,,0.0
+RA,static drive only,vibration,20.0,,0.0
+RA,static drive only,vibration,50.0,,0.0
+RA,static drive only,vibration,100.0,,0.0
+RA,static drive only,vibration,200.0,,0.0
+RA,static drive only,vibration,250.0,,0.0
+RA,static drive only,vibration,300.0,,0.0
+RA,static drive only,vibration,400.0,,0.0
+RA,static drive only,vibration,500.0,,0.0
+PC,full,ramp,,0.0,0.0
+PC,full,vibration,1.0,,0.0
+PC,full,vibration,5.0,,0.0
+PC,full,vibration,10.0,,0.0
+PC,full,vibration,20.0,,0.0
+PC,full,vibration,50.0,,0.0
+PC,full,vibration,100.0,,61.0
+PC,full,vibration,200.0,,124.5
+PC,full,vibration,250.0,,125.0
+PC,full,vibration,300.0,,120.0
+PC,full,vibration,400.0,,110.5
+PC,full,vibration,500.0,,91.0
+PC,no electrical adaptation,ramp,,0.0,0.0
+PC,no electrical adaptation,vibration,1.0,,0.0
+PC,no electrical adaptation,vibration,5.0,,0.0
+PC,no electrical adaptation,vibration,10.0,,0.0
+PC,no electrical adaptation,vibration,20.0,,0.0
+PC,no electrical adaptation,vibration,50.0,,0.0
+PC,no electrical adaptation,vibration,100.0,,92.5
+PC,no electrical adaptation,vibration,200.0,,178.0
+PC,no electrical adaptation,vibration,250.0,,166.5
+PC,no electrical adaptation,vibration,300.0,,182.5
+PC,no electrical adaptation,vibration,400.0,,160.0
+PC,no electrical adaptation,vibration,500.0,,132.0
+PC,static drive only,ramp,,150.0,200.0
+PC,static drive only,vibration,1.0,,3.0
+PC,static drive only,vibration,5.0,,5.0
+PC,static drive only,vibration,10.0,,0.0
+PC,static drive only,vibration,20.0,,0.0
+PC,static drive only,vibration,50.0,,0.0
+PC,static drive only,vibration,100.0,,0.0
+PC,static drive only,vibration,200.0,,0.0
+PC,static drive only,vibration,250.0,,0.0
+PC,static drive only,vibration,300.0,,0.0
+PC,static drive only,vibration,400.0,,0.0
+PC,static drive only,vibration,500.0,,0.0

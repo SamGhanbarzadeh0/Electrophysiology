@@ -1,0 +1,13 @@
+parameter,value
+EL_mV,-70.0
+EK_mV,-90.0
+threshold_mV,-55.0
+reset_mV,-75.0
+tau_m_ms,10.0
+reference_gL_mS,1.0
+refractory_ms,1.0
+dt_ms,0.025
+indentation_hold_ms,2000.0
+ramp_ms,100.0
+vibration_amplitude_mm,0.1
+vibration_bias_mm,0.1

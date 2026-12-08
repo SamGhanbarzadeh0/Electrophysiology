@@ -1,0 +1,5 @@
+receptor,intrinsic_tau_ms,effective_tau_ms,r_squared,n_intervals,status
+SA-I,500.0,142.311399356069,0.9964015672444457,332,fit
+SA-II,1000.0,493.14628657748847,0.999702135665208,337,fit
+RA,50.0,,,16,insufficient intervals or span
+PC,10.0,,,1,insufficient intervals or span

@@ -1,0 +1,10 @@
+{
+  "dt_ms": 0.025,
+  "figures": 13,
+  "tables": 17,
+  "tests": 66,
+  "passed": 66,
+  "numpy": "2.4.6",
+  "python": "3.13.18",
+  "runtime_s": 212.048
+}

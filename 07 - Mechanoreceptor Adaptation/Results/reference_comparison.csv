@@ -1,0 +1,9 @@
+receptor,stimulus,frequency_Hz,grid_count,reference_count,matched_prefix,max_time_error_ms
+SA-I,step,0,22,22,22,0.4181575503395436
+SA-I,vibration,20,6,6,6,0.022488356289812828
+SA-II,step,0,14,14,14,0.22240733096916188
+SA-II,vibration,20,0,0,0,
+RA,step,0,17,17,17,0.2545035607914201
+RA,vibration,20,9,9,9,0.02808715574187204
+PC,step,0,2,2,2,0.007185085086369725
+PC,vibration,250,34,34,34,0.026940379350378407
