@@ -1,0 +1,10 @@
+model,phase,weight,CS_peak_Hz
+Hebbian,Acquisition,0.952362158738,3.79822349544
+Hebbian,Depression,1,4.22946467
+Hebbian,Reacquisition,1,4.22946467
+Bidirectional,Acquisition,0.974044443698,3.99444677899
+Bidirectional,Depression,0.148656378882,0
+Bidirectional,Reacquisition,0.991739363792,4.15465503648
+Calcium,Acquisition,0.540369157881,0.167387299116
+Calcium,Depression,0.498667418653,0
+Calcium,Reacquisition,0.543125675821,0.187714029922

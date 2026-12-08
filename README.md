@@ -32,9 +32,9 @@ A bank of 30 fourth-order gammatone filters drives leaky integrate-and-fire neur
 
 An adaptation-based membrane model for four classes of cutaneous mechanoreceptors: Merkel, Ruffini, Meissner and Pacinian receptors. Sustained indentation and oscillatory stimuli provide the basis for comparing adaptation kinetics and frequency-dependent tactile responses.
 
-**[08 - Hebbian Plasticity](08%20-%20Hebbian%20Plasticity)**
+**[08 - Synaptic Plasticity and Associative Learning](08%20-%20Synaptic%20Plasticity%20and%20Associative%20Learning)**
 
-A minimal two-neuron model of associative learning under a bounded Hebbian plasticity rule. Paired and unpaired stimulus protocols allow the evolution of synaptic efficacy and the response to a conditioned stimulus to be examined before and after training.
+A two-neuron model of associative conditioning under bounded Hebbian, bidirectional rate-dependent, and calcium-dependent plasticity. The simulations compare acquisition, synaptic depression, and reacquisition, with separate analyses of calcium thresholds and spike-pair timing.
 
 **[09 - Network Dynamics and Epilepsy](09%20-%20Network%20Dynamics%20and%20Epilepsy)**
 

@@ -1,0 +1,42 @@
+test,passed,diagnostic
+Rule sign at 0 Hz,True,dz/dt=-0
+Rule sign at 2.5 Hz,True,dz/dt=-0.0025
+Rule sign at 5 Hz,True,dz/dt=0
+Rule sign at 10 Hz,True,dz/dt=0.02
+Presynaptic gating,True,0.0
+Acquisition: DOP853 comparison,True,"rate=7.52e-09 Hz, log-odds=2.55e-11"
+Depression: DOP853 comparison,True,"rate=5.88e-09 Hz, log-odds=1.47e-12"
+Reacquisition: DOP853 comparison,True,"rate=7.5e-09 Hz, log-odds=2.59e-11"
+Acquisition: bounded weights,True,"0.1, 0.974044"
+Acquisition: bounded rates,True,"0, 23.1 Hz"
+Acquisition: signed drive identity,True,0.000172
+Depression: bounded weights,True,"0.148656, 0.974044"
+Depression: bounded rates,True,"4.65e-18, 4.4 Hz"
+Depression: signed drive identity,True,3.11e-06
+Reacquisition: bounded weights,True,"0.148656, 0.991739"
+Reacquisition: bounded rates,True,"1.71e-18, 23.3 Hz"
+Reacquisition: signed drive identity,True,0.000188
+Hebbian control: bounded weights,True,"0.974044, 1"
+Hebbian control: bounded rates,True,"1.53e-17, 4.5 Hz"
+Frozen control: bounded weights,True,"0.974044, 0.974044"
+Frozen control: bounded rates,True,"1.53e-17, 4.4 Hz"
+Rest control: bounded weights,True,"0.974044, 0.974044"
+Rest control: bounded rates,True,"1.43e-322, 9.11e-17 Hz"
+Rest control: signed drive identity,True,1.75e-38
+Naive LTD: bounded weights,True,"0.00478272, 0.1"
+Naive LTD: bounded rates,True,"0, 4 Hz"
+Naive LTD: signed drive identity,True,4.99e-06
+Acquisition: net potentiation,True,0.9740444436979999
+Reacquisition: net potentiation,True,0.9917393637915903
+Depression: net depression,True,0.14865637888216154
+Depression: no positive drive,True,0.0
+Naive LTD: net depression,True,0.004782719011459615
+Naive LTD: no positive drive,True,0.0
+Frozen control: persistent weight,True,0.9740444436979999
+Rest control: persistent weight,True,0.9740444436979999
+Original Hebbian rule cannot depress,True,1.0
+"Conditioned response acquired, suppressed and recovered",True,[0.      3.99445 0.      4.15466]
+Depression persists during 30 s rest,True,0.14865637888216154
+Acquisition: step-size convergence,True,"dw=1.96e-09, dpeak=5.86e-08 Hz"
+Depression: step-size convergence,True,"dw=1.41e-08, dpeak=0 Hz"
+Reacquisition: step-size convergence,True,"dw=2.55e-09, dpeak=4.51e-07 Hz"
