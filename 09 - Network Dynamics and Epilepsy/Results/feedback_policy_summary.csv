@@ -1,0 +1,5 @@
+policy,n_graphs,n_trials,switches,switch_fraction,rate_evaluable,rate_qualified_fraction,mean_charge_nC,mean_loss,mean_successful_charge_nC,evaluation_status
+Sham,3,9,0,0.0,3,0.0,0.0,0.7446282470859785,,Rate-evaluable
+Fixed,3,9,0,0.0,3,0.0,5.0,0.7924061927766912,,Rate-evaluable
+Fixed low dose,3,9,0,0.0,3,0.0,2.5,0.7975160707365784,,Rate-evaluable
+Feedback,3,9,0,0.0,3,0.0,2.5,0.8004334446656763,,Rate-evaluable

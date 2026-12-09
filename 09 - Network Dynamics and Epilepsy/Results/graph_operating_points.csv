@@ -1,0 +1,7 @@
+seed,coarse_candidates,qualified,g_ratio,AS_rate_Hz,SB_rate_Hz,fine_step_status
+42,12,True,2.76,11.7438,12.014999999999999,Not reproduced
+43,1,False,,,,Not tested
+44,4,True,2.85,11.651399999999999,11.744800000000001,Both regimes reproduced
+45,1,True,2.9,11.7202,11.8354,Not reproduced
+46,4,True,2.76,11.722399999999999,11.6906,Not reproduced
+47,3,False,,,,Not tested

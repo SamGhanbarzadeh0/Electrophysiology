@@ -1,0 +1,7 @@
+criterion,observed,target,met,role
+Non-reference graphs with verified AS/SB,5.0,5.0,True,Coverage or recovery target
+Non-reference graphs with sham-eligible trials,5.0,5.0,True,Coverage or recovery target
+Graph-weighted recovery,0.7,0.8,False,Coverage or recovery target
+Advantage vs dose-matched fixed,0.09999999999999998,0.1,True,Coverage or recovery target
+Difference vs high-dose fixed,0.7,0.0,True,Descriptive dose reference
+Charge saving vs high-dose fixed,0.95,0.3,True,Descriptive dose reference

@@ -1,0 +1,25 @@
+parameter,value,units
+N,1000.0,neurons
+p,0.1,probability
+excitatory fraction,0.8,fraction
+Cm,200.0,pF
+gL,12.0,nS
+EL,-70.0,mV
+VT,-50.0,mV
+DeltaT,2.0,mV
+Vdetect,0.0,mV
+Vr,-58.0,mV
+tau_w,300.0,ms
+a_min,0.19,nS
+a_max,0.21,nS
+b,70.0,pA
+tau_s,2.728,ms
+g_exc,0.4,nS
+E_exc,0.0,mV
+E_inh,-80.0,mV
+dt,0.1,ms
+T_primary,2000.0,ms
+nominal_rheobase,200.0,pA
+candidate_drive,440.0,pA
+candidate_ratio,2.76,dimensionless
+seed,42.0,integer

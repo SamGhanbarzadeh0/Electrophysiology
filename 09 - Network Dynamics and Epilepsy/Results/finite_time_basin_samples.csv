@@ -1,0 +1,99 @@
+seed,sampling,adaptation_fraction,other_fraction,R,CV,rate_Hz,active_fraction,CV_coverage,phase_coverage,regime,first_regime,persistent_regime,finite
+42,Grid,0.0,0.0,0.14792372681781787,0.03097234872556563,11.63,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Grid,0.0,0.25,0.07330454821474007,0.02222744979529057,11.74,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Grid,0.0,0.5,0.1115066957727293,0.02099028866845031,11.681,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Grid,0.0,0.75,0.1812673257826499,0.07110986451312233,11.837,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Grid,0.0,1.0,0.5845689686938347,0.3644547071966995,11.987,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+42,Grid,0.25,0.0,0.12871287966001882,0.05021888379765152,11.629,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Grid,0.25,0.25,0.1113225653306566,0.026169273366338463,11.728,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Grid,0.25,0.5,0.11526918926253153,0.043663190272201606,11.782,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Grid,0.25,0.75,0.11586505773982161,0.030713526673775447,11.736,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Grid,0.25,1.0,0.21099349727684,0.022971786745031884,11.652,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Grid,0.5,0.0,0.12369504991375829,0.041465051215280574,11.726,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Grid,0.5,0.25,0.12056381148794454,0.02951111625963611,11.761,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Grid,0.5,0.5,0.1801835006962877,0.04717010096926154,11.664,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Grid,0.5,0.75,0.8622628273873498,0.8353278406299179,11.847,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Grid,0.5,1.0,0.8512272791405063,0.8270875746963925,11.967,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Grid,0.75,0.0,0.08988414809360573,0.028954051186282605,11.717,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Grid,0.75,0.25,0.8680526598361074,0.8555442666660313,12.032,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Grid,0.75,0.5,0.8468763899851831,0.8198395675125607,11.961,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Grid,0.75,0.75,0.8641768285760772,0.8400586998999238,11.981,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Grid,0.75,1.0,0.8524090977415456,0.8298779544706771,11.968,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Grid,1.0,0.0,0.8511511626855759,0.8322432290495059,11.99,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Grid,1.0,0.25,0.8609112905466247,0.8429738536039522,12.048,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Grid,1.0,0.5,0.855582414932231,0.8356900889266872,12.009,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Grid,1.0,0.75,0.8608997234411058,0.840643643884083,11.993,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Grid,1.0,1.0,0.8472216323664878,0.8261220089643677,11.972,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Uniform,0.7798811992750808,0.4717914320146953,0.860033539023272,0.8391246541547015,11.998,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Uniform,0.2895029619956383,0.6685465276795133,0.14307233253722831,0.036570986669124915,11.724,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Uniform,0.9553235336155838,0.5330464289694705,0.8534681904212619,0.840015106099572,12.014,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Uniform,0.12253364806332712,0.9570140419616332,0.633856222426291,0.3974520118584599,11.986,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+42,Uniform,0.12139266647947766,0.06466554685959591,0.11078782032995185,0.027331958904883543,11.733,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Uniform,0.2155137350984241,0.08402786844643828,0.16404799164313158,0.021248931629579193,11.778,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Uniform,0.5896996449969144,0.6796999198862617,0.8544797649621226,0.8317208616787679,11.979,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Uniform,0.4249449726066551,0.09359581109650761,0.06260177975496402,0.022060583910921285,11.739,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Uniform,0.8164343950535289,0.7079781625673972,0.8449303687355677,0.8211685042241501,11.975,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Uniform,0.6591897801768797,0.7891046275787927,0.860159320738331,0.8465888462521773,12.021,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Uniform,0.775682971902323,0.47043637266908633,0.8587258191216836,0.8342818204825536,11.974,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Uniform,0.4951380877752727,0.9617586301726275,0.8567934121518701,0.8364499381443394,11.996,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Uniform,0.3407210395158259,0.13371233947819372,0.11704043303805406,0.022357074754193518,11.748,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Uniform,0.5683648682894795,0.9244984389994763,0.8596164765109701,0.8402623426331772,12.011,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Uniform,0.352484282566507,0.7363817534202735,0.20460310592871958,0.050454948249560705,11.712,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Uniform,0.061934506225773345,0.5378358178880953,0.08285965823308838,0.023110431034241506,11.704,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Uniform,0.5363129184440458,0.3911625549919424,0.25329341350785073,0.12228348816532199,11.772,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Uniform,0.8741720340658098,0.8732295484020105,0.8470573587941855,0.8231371885014129,11.982,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Uniform,0.8660349329123588,0.4732520750493986,0.850566099241399,0.8292837018431565,12.001,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Uniform,0.45125590686598727,0.16746360954269757,0.18574114991965326,0.02653332640014755,11.827,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Uniform,0.9042492973922811,0.900418517959288,0.8622929320601085,0.8403336101384382,12.001,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,Uniform,0.1517022138002052,0.510016425672011,0.15252580498892845,0.02257875862268854,11.702,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Uniform,0.35232975850667414,0.338576667282674,0.10531212852009139,0.03569201156868699,11.807,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,Uniform,0.9125072614403464,0.5320285510505793,0.8495933966046215,0.8220706585848455,11.973,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Grid,0.0,0.0,0.04577279258366799,0.017328718241493707,11.685,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+46,Grid,0.0,0.25,0.10909696038191256,0.031917088251818236,11.68,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+46,Grid,0.0,0.5,0.6664638530501118,0.4080619277524158,11.161,1.0,1.0,1.0,Synchronous spiking,Intermediate,Variable,True
+46,Grid,0.0,0.75,0.6233574861093075,0.35959727674709707,11.452,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,Grid,0.0,1.0,0.6249608659661638,0.375093233626361,11.497,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,Grid,0.25,0.0,0.2201896763725296,0.0649534418695803,11.77,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+46,Grid,0.25,0.25,0.21165898144707362,0.09805455510573978,11.611,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+46,Grid,0.25,0.5,0.6076119316470217,0.36461976588962175,11.299,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,Grid,0.25,0.75,0.6480690757838485,0.3946943121447481,11.8,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,Grid,0.25,1.0,0.6415948775693002,0.3981269006866385,11.92,1.0,1.0,1.0,Intermediate,Synchronous spiking,Variable,True
+46,Grid,0.5,0.0,0.6361725129286762,0.3818853331244844,11.404,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,Grid,0.5,0.25,0.6566931351629062,0.3942188232330823,11.686,1.0,1.0,1.0,Synchronous spiking,Intermediate,Variable,True
+46,Grid,0.5,0.5,0.8651248529541488,0.8153537356682755,11.835,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Grid,0.5,0.75,0.8688101028295702,0.8393616155316997,12.017,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Grid,0.5,1.0,0.8635928340178114,0.8359258515607391,11.998,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Grid,0.75,0.0,0.6230227688577448,0.38576714008312996,11.936,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,Grid,0.75,0.25,0.8731712872697349,0.787506991815277,11.02,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Grid,0.75,0.5,0.8701320501154386,0.8393945915480424,11.998,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Grid,0.75,0.75,0.8718972800240958,0.8377894306888679,12.022,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Grid,0.75,1.0,0.8730836004005738,0.8473520716428212,12.016,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Grid,1.0,0.0,0.5661324685510063,0.3375714682356939,11.746,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,Grid,1.0,0.25,0.8684564609864864,0.7780954815277897,11.008,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Grid,1.0,0.5,0.8778009007713596,0.845031670265139,12.004,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Grid,1.0,0.75,0.8754139686756248,0.8377604890633136,11.981,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Grid,1.0,1.0,0.8668044801383924,0.8341215470199613,11.973,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Uniform,0.6369683069396468,0.9968007842038827,0.8711162806274857,0.8405396041755698,12.021,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Uniform,0.5358758531706179,0.7918920278864551,0.8716119154149218,0.8400465001099738,11.995,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Uniform,0.9750423622593755,0.7822968080684154,0.8682606577721628,0.8301355644718549,11.986,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Uniform,0.7492616575447943,0.7226200441153932,0.8703098470127064,0.8345822967152671,12.02,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Uniform,0.11574631437431437,0.36726529417122333,0.66155219132977,0.3937831866252427,11.317,1.0,1.0,1.0,Synchronous spiking,Intermediate,Variable,True
+46,Uniform,0.6774051737767801,0.7766946675811335,0.8742879318190384,0.8418820353618711,12.013,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Uniform,0.015581760010333512,0.25640761961514746,0.10719707651943047,0.028804494559915888,11.684,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+46,Uniform,0.448729345143257,0.7111568432762233,0.8623092693493963,0.8181893115530705,11.783,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Uniform,0.22316130681361168,0.8822234717639883,0.6294817182289238,0.3890394156381645,11.952,1.0,1.0,1.0,Intermediate,Synchronous spiking,Variable,True
+46,Uniform,0.23883970166302548,0.8987657983293744,0.6222415542090204,0.3778778687540075,11.782,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,Uniform,0.8542281035441393,0.9748345642700873,0.8639356457490447,0.8249986002507307,12.001,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Uniform,0.535790455358711,0.5965651056031931,0.8673944286897346,0.8282932353513196,11.944,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Uniform,0.3037651527758034,0.7151963407549193,0.49400801728484095,0.28660724419813277,11.741,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,Uniform,0.4920995795136872,0.38722307511577736,0.6098915856858433,0.3783339323941791,11.97,1.0,1.0,1.0,Intermediate,Synchronous spiking,Variable,True
+46,Uniform,0.9662412165304186,0.002299843021070558,0.6285422352043435,0.39469955639396714,11.973,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,Uniform,0.45482738525144306,0.7462861923379622,0.8637455566123555,0.8305786131915559,11.905,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Uniform,0.3854394285442462,0.11456428751874581,0.6447454137281255,0.3937868782480759,11.791,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,Uniform,0.25182657305899914,0.25876861535931417,0.6000713349224498,0.3669644953409438,11.849,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,Uniform,0.976276226935678,0.18783158356189,0.8682718407571478,0.7573008374669543,11.302,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Uniform,0.8939450767314052,0.30597150092296477,0.8743024295453984,0.8205162133432391,11.695,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Uniform,0.5344541466205501,0.5846397938328594,0.8711377540252353,0.8382028091154898,11.97,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,Uniform,0.010594956309713965,0.5254467277523343,0.618083362867051,0.3749643125268602,11.293,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,Uniform,0.9224099857932805,0.16140457747397607,0.6059753048250329,0.3628184514962821,11.458,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,Uniform,0.05845037995528324,0.8922846094637752,0.6174435374918654,0.35925332657563813,11.497,1.0,1.0,1.0,Intermediate,Synchronous spiking,Variable,True

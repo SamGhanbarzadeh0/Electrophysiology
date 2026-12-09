@@ -1,0 +1,5 @@
+seed,status,target,amplitude_pA,count,duration_ms,phase,planned_charge_nC,successes,n,late_R,fixed_onset,period_ms,peak_floor_Hz
+42,Calibrated,Mixed,100.0,100,500.0,0.75,5.0,2,2,0.13636573305434352,347.5,170.0,61.10000000000001
+44,Calibrated,Inhibitory,-100.0,100,500.0,0.75,5.0,2,2,0.11591200596313574,402.5,170.0,56.95
+45,Calibrated,Excitatory,100.0,100,500.0,0.5,5.0,1,2,0.2899071809838705,352.5,170.0,52.85
+46,Calibrated,Inhibitory,100.0,100,500.0,0.0,5.0,2,2,0.14360458763991735,362.5,170.0,60.0

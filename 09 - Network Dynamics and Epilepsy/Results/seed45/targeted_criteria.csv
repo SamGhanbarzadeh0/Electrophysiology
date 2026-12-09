@@ -1,0 +1,5 @@
+criterion,observed,target,met,role
+All eight states sham-eligible,8.0,8.0,True,Coverage or recovery target
+Recovery fraction,0.625,0.8,False,Coverage or recovery target
+Advantage vs dose-matched fixed,-0.125,0.1,False,Coverage or recovery target
+Charge saving vs high-dose fixed,0.949,0.3,True,Descriptive dose reference

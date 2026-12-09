@@ -1,0 +1,45 @@
+quantity,value
+N,1000
+connections,99616
+analytic saddle-node current pA,220.0033149676095
+reference ratio,2.75
+pulse and refined ratio,2.76
+finite-grid coexistence candidates,"[2.75, 2.8]"
+number of E/I sweep trials,42
+unique short pulse trials including shams,118
+"minimum tested controlled induction pA, 100 ms, all neurons",150.0
+"minimum tested controlled induction pA, 500 ms, all neurons",100.0
+"minimum tested controlled induction pA, 1000 ms, all neurons",100.0
+Induction controlled late-window switches,10/10
+Suppression controlled late-window switches,7/18
+Induction controlled follow-up windows at dt=0.05 ms,4/4
+Induction controlled follow-up windows at dt=0.1 ms,4/4
+Suppression controlled follow-up windows at dt=0.05 ms,4/4
+Suppression controlled follow-up windows at dt=0.1 ms,4/4
+Initial phase evaluation: Phase feedback recoveries,6/9
+Initial phase evaluation: Dose-matched fixed recoveries,3/9
+Initial phase evaluation: Low-dose fixed recoveries,2/9
+Initial phase evaluation: Sham recoveries,0/9
+Initial phase evaluation: both,3
+Initial phase evaluation: feedback only,3
+Initial phase evaluation: fixed only,0
+Initial phase evaluation: neither,3
+Refined within-graph evaluation: Phase feedback recoveries,14/20
+Refined within-graph evaluation: Dose-matched fixed recoveries,12/20
+Refined within-graph evaluation: Low-dose fixed recoveries,2/20
+Refined within-graph evaluation: Sham recoveries,0/20
+Refined within-graph evaluation: both,11
+Refined within-graph evaluation: feedback only,3
+Refined within-graph evaluation: fixed only,1
+Refined within-graph evaluation: neither,5
+Seed 45 follow-up: Phase feedback recoveries,5/8
+Seed 45 follow-up: Dose-matched fixed recoveries,6/8
+Seed 45 follow-up: Low-dose fixed recoveries,0/8
+Seed 45 follow-up: Sham recoveries,0/8
+Seed 45 follow-up: both,3
+Seed 45 follow-up: feedback only,2
+Seed 45 follow-up: fixed only,3
+Seed 45 follow-up: neither,0
+Qualified graphs at primary step,6
+Finer-step same-state pairs,9/12
+Finer-step independent pairs,2/12

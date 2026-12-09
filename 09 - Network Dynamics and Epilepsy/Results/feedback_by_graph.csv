@@ -1,0 +1,13 @@
+seed,policy,n,switch_fraction,rate_qualified_fraction,mean_charge_nC,mean_loss
+45,Feedback,3,0.0,,2.5,
+45,Fixed,3,0.0,,5.0,
+45,Fixed low dose,3,0.0,,2.5,
+45,Sham,3,0.0,,0.0,
+46,Feedback,3,0.0,0.0,2.5,0.8004334446656763
+46,Fixed,3,0.0,0.0,5.0,0.7924061927766911
+46,Fixed low dose,3,0.0,0.0,2.5,0.7975160707365784
+46,Sham,3,0.0,0.0,0.0,0.7446282470859785
+47,Feedback,3,0.0,,2.5,
+47,Fixed,3,0.0,,5.0,
+47,Fixed low dose,3,0.0,,2.5,
+47,Sham,3,0.0,,0.0,

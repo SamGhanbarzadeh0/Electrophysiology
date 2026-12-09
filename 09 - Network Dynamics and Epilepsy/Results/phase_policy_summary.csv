@@ -1,0 +1,6 @@
+policy,graphs,trials,switches,graph_weighted_success,mean_charge_nC,mean_R
+Sham,4,12,0,0.0,0.0,0.8357503512548099
+Low-dose fixed,4,12,4,0.3333333333333333,2.5,0.5617337559075153
+Fixed high dose,4,12,0,0.0,100.0,0.8450688477074847
+Dose-matched fixed,4,12,4,0.3333333333333333,5.0,0.4781609551850844
+Phase feedback,4,12,9,0.75,5.0,0.25397338625076754

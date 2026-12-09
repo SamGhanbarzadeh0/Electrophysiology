@@ -1,0 +1,13 @@
+seed,history,R,CV,rate_Hz,active_fraction,CV_coverage,phase_coverage,regime,first_regime,persistent_regime,finite
+42,A,0.14792372681781787,0.03097234872556563,11.63,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,B,0.8472216323664878,0.8261220089643677,11.972,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+43,A,0.6681727524453435,0.41325761353327184,11.816,1.0,1.0,1.0,Synchronous spiking,Intermediate,Variable,True
+43,B,0.652560689268351,0.4142158348727898,12.059,1.0,1.0,1.0,Synchronous spiking,Synchronous spiking,Synchronous spiking,True
+44,A,0.642835072570731,0.3981789473471168,11.963,1.0,1.0,1.0,Intermediate,Synchronous spiking,Variable,True
+44,B,0.653358799816723,0.39891769329393256,11.238,1.0,1.0,1.0,Synchronous spiking,Synchronous spiking,Synchronous spiking,True
+45,A,0.651979155188412,0.4102376429070821,11.953,1.0,1.0,1.0,Synchronous spiking,Synchronous spiking,Synchronous spiking,True
+45,B,0.8927439307361577,0.8669392673972964,12.097,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,A,0.04577279258366799,0.017328718241493707,11.685,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+46,B,0.8668044801383924,0.8341215470199613,11.973,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+47,A,0.6815392044191972,0.43237722230412645,11.27,1.0,1.0,1.0,Synchronous spiking,Synchronous spiking,Synchronous spiking,True
+47,B,0.9006199556113142,0.862231038884658,11.953,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True

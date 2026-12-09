@@ -38,6 +38,6 @@ A two-neuron model of associative conditioning under bounded Hebbian, bidirectio
 
 **[09 - Network Dynamics and Epilepsy](09%20-%20Network%20Dynamics%20and%20Epilepsy)**
 
-A recurrent network of adaptive exponential integrate-and-fire neurons is used to study the relationship between excitation–inhibition balance, bistability and seizure-like synchronisation. The project also considers the effects of external perturbations on the onset and suppression of synchronous activity.
+A recurrent conductance-based AdEx network with 1,000 neurons and six graph realizations. The simulations examine excitation-inhibition balance, history-dependent firing, adaptation, hysteresis, and current-pulse control of synchronous bursting. The paired stimulation tests compare phase feedback with dose-matched fixed pulses, including sensitivity to graph calibration and integration step.
 
-Projects 01-08 include executed simulation notebooks. Project 09 will be added after review.
+All nine projects include executed simulation notebooks, figures, and numerical results.

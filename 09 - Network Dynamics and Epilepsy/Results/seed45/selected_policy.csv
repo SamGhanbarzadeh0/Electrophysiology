@@ -1,0 +1,2 @@
+seed,target,amplitude_pA,count,duration_ms,phase,fixed_onset,peak_floor_Hz,period_ms,calibration_switches,calibration_trials,nominal_charge_nC,status
+45,Inhibitory,150.0,200,170.0,0.6875,380.0,52.85,170.0,3,3,5.1,Calibration complete

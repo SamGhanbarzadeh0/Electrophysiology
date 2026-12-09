@@ -1,0 +1,10 @@
+g_ratio,duration_ms,fraction,min_tested_amplitude_pA,n_positive_success,grid_spacing_pA,sham_preserved
+2.76,100.0,0.1,,0,50,True
+2.76,100.0,0.5,,0,50,True
+2.76,100.0,1.0,150.0,2,50,True
+2.76,500.0,0.1,,0,50,True
+2.76,500.0,0.5,,0,50,True
+2.76,500.0,1.0,100.0,3,50,True
+2.76,1000.0,0.1,,0,50,True
+2.76,1000.0,0.5,,0,50,True
+2.76,1000.0,1.0,100.0,3,50,True

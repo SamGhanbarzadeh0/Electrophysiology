@@ -1,0 +1,21 @@
+seed,dt_ms,drive_pA,g_ratio,AS_screen,SB_screen,verified
+42,0.05,440.0,2.73,Intermediate,Intermediate,False
+42,0.05,440.0,2.79,Asynchronous spiking,Asynchronous spiking,False
+42,0.025,440.0,2.73,Intermediate,Intermediate,False
+42,0.025,440.0,2.79,Asynchronous spiking,Asynchronous spiking,False
+43,0.05,460.0,2.83,Intermediate,Intermediate,False
+43,0.05,460.0,2.89,Asynchronous spiking,Asynchronous spiking,False
+44,0.025,440.0,2.82,Asynchronous spiking,Asynchronous spiking,False
+44,0.025,440.0,2.88,Asynchronous spiking,Asynchronous spiking,False
+45,0.05,440.0,2.87,Intermediate,Synchronous bursts,False
+45,0.05,440.0,2.93,Intermediate,Asynchronous spiking,False
+45,0.025,440.0,2.87,Intermediate,Synchronous bursts,False
+45,0.025,440.0,2.93,Asynchronous spiking,Synchronous bursts,False
+46,0.05,440.0,2.73,Intermediate,Synchronous bursts,False
+46,0.05,440.0,2.79,Asynchronous spiking,Synchronous bursts,True
+46,0.025,440.0,2.73,Intermediate,Intermediate,False
+46,0.025,440.0,2.79,Intermediate,Intermediate,False
+47,0.05,460.0,2.98,Asynchronous spiking,Asynchronous spiking,False
+47,0.05,460.0,3.04,Asynchronous spiking,Asynchronous spiking,False
+47,0.025,460.0,2.98,Asynchronous spiking,Intermediate,False
+47,0.025,460.0,3.04,Asynchronous spiking,Asynchronous spiking,False

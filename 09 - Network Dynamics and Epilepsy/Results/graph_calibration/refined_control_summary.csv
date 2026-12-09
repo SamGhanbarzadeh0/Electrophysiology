@@ -1,0 +1,6 @@
+policy,graphs,n,switches,fraction,charge,mean_R
+Sham,5,20,0,0.0,0.0,0.8263381977720237
+Low-dose fixed,5,20,2,0.1,2.5,0.7104087792009893
+Fixed high dose,5,20,0,0.0,100.0,0.8314402070750766
+Dose-matched fixed,5,20,12,0.6,5.0,0.33922228298984897
+Phase feedback,5,20,14,0.7,5.0,0.2623559111634152

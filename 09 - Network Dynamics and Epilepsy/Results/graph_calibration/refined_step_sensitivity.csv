@@ -1,0 +1,13 @@
+seed,g_ratio,drive_pA,dt_ms,same_state_verified,independent_verified
+42,2.76,440.0,0.05,True,False
+42,2.76,440.0,0.025,True,False
+43,2.86,460.0,0.05,True,False
+43,2.86,460.0,0.025,False,True
+44,2.85,440.0,0.05,True,True
+44,2.85,440.0,0.025,True,False
+45,2.9,440.0,0.05,False,False
+45,2.9,440.0,0.025,False,False
+46,2.76,440.0,0.05,True,False
+46,2.76,440.0,0.025,True,False
+47,3.01,460.0,0.05,True,False
+47,3.01,460.0,0.025,True,False

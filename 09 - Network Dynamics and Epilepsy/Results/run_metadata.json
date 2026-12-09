@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "dt_ms": 0.1,
+  "network_size": 1000,
+  "graph_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "elapsed_seconds": 7112.800393400998,
+  "numerical_checks_passed": 669,
+  "numerical_checks_total": 669,
+  "figures": 23,
+  "tables": 40,
+  "numpy": "2.4.6",
+  "trace_columns": [
+    "V_E0_mV",
+    "V_I0_mV",
+    "w_E0_pA",
+    "mean_GE_nS",
+    "mean_GI_nS",
+    "spike_count",
+    "mean_w_pA",
+    "mean_IE_pA",
+    "mean_II_pA",
+    "mean_wE_pA",
+    "mean_wI_pA"
+  ]
+}

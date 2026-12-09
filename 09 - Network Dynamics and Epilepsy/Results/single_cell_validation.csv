@@ -1,0 +1,13 @@
+drive_pA,dt_ms,reference_spikes,simulated_spikes,max_timing_error_ms,timing_comparison
+200.0,0.1,0,0,,No spikes in either solver
+200.0,0.05,0,0,,No spikes in either solver
+200.0,0.025,0,0,,No spikes in either solver
+300.0,0.1,3,3,0.13949254186957205,Matched spikes
+300.0,0.05,3,3,0.08949254186956068,Matched spikes
+300.0,0.025,3,3,0.020145923402466792,Matched spikes
+440.0,0.1,8,8,0.2876261739551751,Matched spikes
+440.0,0.05,8,8,0.0926285618865279,Matched spikes
+440.0,0.025,8,8,0.0626261739552092,Matched spikes
+600.0,0.1,13,13,0.3390076576843626,Matched spikes
+600.0,0.05,13,13,0.17460071626885565,Matched spikes
+600.0,0.025,13,13,0.08900765768436258,Matched spikes

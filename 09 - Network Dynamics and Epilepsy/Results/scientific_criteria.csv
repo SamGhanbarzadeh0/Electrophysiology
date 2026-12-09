@@ -1,0 +1,6 @@
+criterion,observed,target,met,status
+Both calibration regimes reproduced,1.0,1.0,True,Met
+Independent rate-evaluable held-out graphs,1.0,5.0,False,Not met
+Feedback rate-qualified recovery fraction,0.0,0.8,False,Not met
+Mean charge reduction vs fixed,0.5,0.3,True,Met
+Recovery difference vs fixed,0.0,0.0,True,Met

@@ -1,0 +1,261 @@
+seed,g_ratio,drive_pA,dt_ms,history,start_ms,expected,R,CV,rate_Hz,active_fraction,CV_coverage,phase_coverage,regime,preparation
+42,2.76,440.0,0.05,A,1000.0,Asynchronous spiking,0.11792197544810716,0.025720644535506803,11.818,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+42,2.76,440.0,0.05,A,5000.0,Asynchronous spiking,0.12347262462485269,0.040583495895081305,11.696,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+42,2.76,440.0,0.05,A,10000.0,Asynchronous spiking,0.1252511416716611,0.025745815351594585,11.8,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+42,2.76,440.0,0.05,A,15000.0,Asynchronous spiking,0.08048720718061812,0.03133450878628082,11.739,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+42,2.76,440.0,0.05,A,18500.0,Asynchronous spiking,0.1448697232115207,0.05674160059820551,11.788,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+42,2.76,440.0,0.05,B,1000.0,Synchronous bursts,0.8609277140229696,0.8506352980225645,12.035,1.0,1.0,1.0,Synchronous bursts,Same initial state
+42,2.76,440.0,0.05,B,5000.0,Synchronous bursts,0.8614012483204846,0.8253771081380609,11.776,1.0,1.0,1.0,Synchronous bursts,Same initial state
+42,2.76,440.0,0.05,B,10000.0,Synchronous bursts,0.8501745551190626,0.8312011082452719,12.016,1.0,1.0,1.0,Synchronous bursts,Same initial state
+42,2.76,440.0,0.05,B,15000.0,Synchronous bursts,0.869623587274867,0.791110238583191,11.094,1.0,1.0,1.0,Synchronous bursts,Same initial state
+42,2.76,440.0,0.05,B,18500.0,Synchronous bursts,0.8482303807806889,0.8250213776642866,11.992,1.0,1.0,1.0,Synchronous bursts,Same initial state
+42,2.76,440.0,0.05,A,1000.0,Asynchronous spiking,0.5916912266502531,0.3572431231555353,11.784,1.0,1.0,1.0,Intermediate,Independent preparation
+42,2.76,440.0,0.05,A,5000.0,Asynchronous spiking,0.32995177243205787,0.15866064069840746,11.59,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.05,A,10000.0,Asynchronous spiking,0.1432435954293028,0.06941344050372585,11.637,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.05,A,15000.0,Asynchronous spiking,0.10441287908808178,0.0254016240380537,11.712,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.05,A,18500.0,Asynchronous spiking,0.0647446320355436,0.023248011420580944,11.757,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.05,B,1000.0,Synchronous bursts,0.48406613853505354,0.28816994445123845,11.777,1.0,1.0,1.0,Intermediate,Independent preparation
+42,2.76,440.0,0.05,B,5000.0,Synchronous bursts,0.25118765118609626,0.12725352188312522,11.784,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.05,B,10000.0,Synchronous bursts,0.12373447106995726,0.04301155323805326,11.73,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.05,B,15000.0,Synchronous bursts,0.09610757161152751,0.02536104775829038,11.752,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.05,B,18500.0,Synchronous bursts,0.12423486005227406,0.021619489849888394,11.736,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.025,A,1000.0,Asynchronous spiking,0.12039767586646954,0.0268421770485471,11.802,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+42,2.76,440.0,0.025,A,5000.0,Asynchronous spiking,0.18694694896981667,0.03193756810403556,11.797,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+42,2.76,440.0,0.025,A,10000.0,Asynchronous spiking,0.1738902205493093,0.030258043586584838,11.748,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+42,2.76,440.0,0.025,A,15000.0,Asynchronous spiking,0.16174078642558432,0.04233133394326233,11.661,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+42,2.76,440.0,0.025,A,18500.0,Asynchronous spiking,0.1857340793605288,0.03691159998133986,11.646,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+42,2.76,440.0,0.025,B,1000.0,Synchronous bursts,0.862602536346796,0.8530974987692077,12.04,1.0,1.0,1.0,Synchronous bursts,Same initial state
+42,2.76,440.0,0.025,B,5000.0,Synchronous bursts,0.8618657355690287,0.8174323679256317,11.643,1.0,1.0,1.0,Synchronous bursts,Same initial state
+42,2.76,440.0,0.025,B,10000.0,Synchronous bursts,0.8596865976013613,0.8402718114414699,12.004,1.0,1.0,1.0,Synchronous bursts,Same initial state
+42,2.76,440.0,0.025,B,15000.0,Synchronous bursts,0.8574438944394376,0.782459312928266,11.134,1.0,1.0,1.0,Synchronous bursts,Same initial state
+42,2.76,440.0,0.025,B,18500.0,Synchronous bursts,0.8638480207933829,0.8472472388729256,12.019,1.0,1.0,1.0,Synchronous bursts,Same initial state
+42,2.76,440.0,0.025,A,1000.0,Asynchronous spiking,0.12671852754297663,0.032150823248778236,11.784,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.025,A,5000.0,Asynchronous spiking,0.08661880852157176,0.028676016463431243,11.812,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.025,A,10000.0,Asynchronous spiking,0.16359655320393252,0.035740192304344776,11.744,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.025,A,15000.0,Asynchronous spiking,0.20566800528079,0.03195475214103189,11.639,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.025,A,18500.0,Asynchronous spiking,0.1487333677354059,0.027017403986451874,11.767,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.025,B,1000.0,Synchronous bursts,0.5500032459729765,0.3281173508297269,11.823,1.0,1.0,1.0,Intermediate,Independent preparation
+42,2.76,440.0,0.025,B,5000.0,Synchronous bursts,0.594685247223562,0.36881123729778875,11.931,1.0,1.0,1.0,Intermediate,Independent preparation
+42,2.76,440.0,0.025,B,10000.0,Synchronous bursts,0.15186739177721484,0.04444337906561704,11.754,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.025,B,15000.0,Synchronous bursts,0.2245492917459103,0.06438669747904102,11.623,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+42,2.76,440.0,0.025,B,18500.0,Synchronous bursts,0.24071443174868384,0.03041375194742214,11.792,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.05,A,1000.0,Asynchronous spiking,0.3377446594741136,0.19809445420280433,12.971,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+43,2.86,460.0,0.05,A,5000.0,Asynchronous spiking,0.32405574281062416,0.16510303463628342,12.747,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+43,2.86,460.0,0.05,A,10000.0,Asynchronous spiking,0.17223261740548534,0.07702445367856446,12.806,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+43,2.86,460.0,0.05,A,15000.0,Asynchronous spiking,0.11432717735634139,0.039877186990498206,12.676,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+43,2.86,460.0,0.05,A,18500.0,Asynchronous spiking,0.15450084048069562,0.04533990027683203,12.707,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+43,2.86,460.0,0.05,B,1000.0,Synchronous bursts,0.8485780695284384,0.8079166226241836,12.126,1.0,1.0,1.0,Synchronous bursts,Same initial state
+43,2.86,460.0,0.05,B,5000.0,Synchronous bursts,0.8502629030770535,0.810741916059346,12.087,1.0,1.0,1.0,Synchronous bursts,Same initial state
+43,2.86,460.0,0.05,B,10000.0,Synchronous bursts,0.8479156622736341,0.8114400030788235,12.037,1.0,1.0,1.0,Synchronous bursts,Same initial state
+43,2.86,460.0,0.05,B,15000.0,Synchronous bursts,0.8442798902688108,0.7996581389777792,12.092,1.0,1.0,1.0,Synchronous bursts,Same initial state
+43,2.86,460.0,0.05,B,18500.0,Synchronous bursts,0.8263885078970881,0.776024764970412,12.019,1.0,1.0,1.0,Synchronous bursts,Same initial state
+43,2.86,460.0,0.05,A,1000.0,Asynchronous spiking,0.19915281478856248,0.10741678332837284,12.891,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.05,A,5000.0,Asynchronous spiking,0.173188839926602,0.09398804526217511,12.57,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.05,A,10000.0,Asynchronous spiking,0.19017532928775188,0.031830901602475474,12.619,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.05,A,15000.0,Asynchronous spiking,0.1292107362404414,0.0340807183953036,12.636,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.05,A,18500.0,Asynchronous spiking,0.13352320970028958,0.0586458918906433,12.51,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.05,B,1000.0,Synchronous bursts,0.13867654403793883,0.035456918174236414,12.778,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.05,B,5000.0,Synchronous bursts,0.11546344510969057,0.03021524171219847,12.727,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.05,B,10000.0,Synchronous bursts,0.10266510522111562,0.02229476949476287,12.702,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.05,B,15000.0,Synchronous bursts,0.10696573307203089,0.032815706077498216,12.542,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.05,B,18500.0,Synchronous bursts,0.09709523325901177,0.026017148183988134,12.645,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.025,A,1000.0,Asynchronous spiking,0.3460012619192386,0.20320784958824561,12.977,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+43,2.86,460.0,0.025,A,5000.0,Asynchronous spiking,0.31547286324737217,0.17460903207915585,12.848,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+43,2.86,460.0,0.025,A,10000.0,Asynchronous spiking,0.4567618347397432,0.2747361431393887,12.751,1.0,1.0,1.0,Intermediate,Same initial state
+43,2.86,460.0,0.025,A,15000.0,Asynchronous spiking,0.1870060923867536,0.0834563874425645,12.674,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+43,2.86,460.0,0.025,A,18500.0,Asynchronous spiking,0.1686607766225231,0.05076660270665955,12.68,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+43,2.86,460.0,0.025,B,1000.0,Synchronous bursts,0.8520786494259984,0.8114135154720035,12.127,1.0,1.0,1.0,Synchronous bursts,Same initial state
+43,2.86,460.0,0.025,B,5000.0,Synchronous bursts,0.8472762145135238,0.787808563987907,12.219,1.0,1.0,1.0,Synchronous bursts,Same initial state
+43,2.86,460.0,0.025,B,10000.0,Synchronous bursts,0.8522006792015904,0.8116729756347968,12.047,1.0,1.0,1.0,Synchronous bursts,Same initial state
+43,2.86,460.0,0.025,B,15000.0,Synchronous bursts,0.8383143931465521,0.7994182942109795,12.011,1.0,1.0,1.0,Synchronous bursts,Same initial state
+43,2.86,460.0,0.025,B,18500.0,Synchronous bursts,0.8361311476969785,0.8027390669618626,12.046,1.0,1.0,1.0,Synchronous bursts,Same initial state
+43,2.86,460.0,0.025,A,1000.0,Asynchronous spiking,0.09441769083430493,0.033355235112503545,12.678,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.025,A,5000.0,Asynchronous spiking,0.11264733909395488,0.028981384255568746,12.68,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.025,A,10000.0,Asynchronous spiking,0.10515888691473617,0.02624134830849601,12.68,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.025,A,15000.0,Asynchronous spiking,0.20082471329719084,0.03696167125013497,12.554,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.025,A,18500.0,Asynchronous spiking,0.11099472815718564,0.024104823090774545,12.672,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+43,2.86,460.0,0.025,B,1000.0,Synchronous bursts,0.8480400303870127,0.8132129254950444,12.051,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+43,2.86,460.0,0.025,B,5000.0,Synchronous bursts,0.8253562602984877,0.7694746510886061,13.565,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+43,2.86,460.0,0.025,B,10000.0,Synchronous bursts,0.8292942296785644,0.7880320215756624,13.817,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+43,2.86,460.0,0.025,B,15000.0,Synchronous bursts,0.8633699297431403,0.829330429295098,12.092,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+43,2.86,460.0,0.025,B,18500.0,Synchronous bursts,0.8180018255112698,0.7721840294777748,13.889,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+44,2.85,440.0,0.05,A,1000.0,Asynchronous spiking,0.18302767564000688,0.04972312338296917,11.692,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+44,2.85,440.0,0.05,A,5000.0,Asynchronous spiking,0.17145882005346774,0.06865852500944711,11.769,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+44,2.85,440.0,0.05,A,10000.0,Asynchronous spiking,0.12961122188262725,0.024887118377206342,11.74,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+44,2.85,440.0,0.05,A,15000.0,Asynchronous spiking,0.133749942844328,0.027320734032793836,11.703,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+44,2.85,440.0,0.05,A,18500.0,Asynchronous spiking,0.14986740215386646,0.023634015221749308,11.661,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+44,2.85,440.0,0.05,B,1000.0,Synchronous bursts,0.8498742352022218,0.8155311308614401,11.969,1.0,1.0,1.0,Synchronous bursts,Same initial state
+44,2.85,440.0,0.05,B,5000.0,Synchronous bursts,0.8397906032003947,0.79768877446114,11.868,1.0,1.0,1.0,Synchronous bursts,Same initial state
+44,2.85,440.0,0.05,B,10000.0,Synchronous bursts,0.8560701194649596,0.8263184438629454,12.002,1.0,1.0,1.0,Synchronous bursts,Same initial state
+44,2.85,440.0,0.05,B,15000.0,Synchronous bursts,0.8328689747888679,0.8023083899257749,12.01,1.0,1.0,1.0,Synchronous bursts,Same initial state
+44,2.85,440.0,0.05,B,18500.0,Synchronous bursts,0.8636409911561057,0.7747830685133065,11.116,1.0,1.0,1.0,Synchronous bursts,Same initial state
+44,2.85,440.0,0.05,A,1000.0,Asynchronous spiking,0.18593239819487056,0.021492293206104844,11.615,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+44,2.85,440.0,0.05,A,5000.0,Asynchronous spiking,0.16020694426915455,0.03661617433796127,11.698,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+44,2.85,440.0,0.05,A,10000.0,Asynchronous spiking,0.149914534439997,0.025741709802881558,11.759,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+44,2.85,440.0,0.05,A,15000.0,Asynchronous spiking,0.16453659662328607,0.02416564705519421,11.79,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+44,2.85,440.0,0.05,A,18500.0,Asynchronous spiking,0.10535168688491234,0.03535793340102613,11.697,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+44,2.85,440.0,0.05,B,1000.0,Synchronous bursts,0.8555507418261924,0.827159357014043,12.013,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+44,2.85,440.0,0.05,B,5000.0,Synchronous bursts,0.8550118314783749,0.8331906102981129,12.013,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+44,2.85,440.0,0.05,B,10000.0,Synchronous bursts,0.8609978854114176,0.8295259357245269,12.016,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+44,2.85,440.0,0.05,B,15000.0,Synchronous bursts,0.8250659941676963,0.7862481634511218,11.93,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+44,2.85,440.0,0.05,B,18500.0,Synchronous bursts,0.8484708820543421,0.7954739492636574,11.66,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+44,2.85,440.0,0.025,A,1000.0,Asynchronous spiking,0.18310908364042092,0.0517330176758986,11.693,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+44,2.85,440.0,0.025,A,5000.0,Asynchronous spiking,0.09669840099744084,0.036011777454851894,11.766,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+44,2.85,440.0,0.025,A,10000.0,Asynchronous spiking,0.1899097624598928,0.021747240807339262,11.821,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+44,2.85,440.0,0.025,A,15000.0,Asynchronous spiking,0.1397605298587861,0.05066829673692326,11.688,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+44,2.85,440.0,0.025,A,18500.0,Asynchronous spiking,0.13738187961077097,0.030740463802863834,11.669,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+44,2.85,440.0,0.025,B,1000.0,Synchronous bursts,0.8506704209677268,0.816924224234277,11.978,1.0,1.0,1.0,Synchronous bursts,Same initial state
+44,2.85,440.0,0.025,B,5000.0,Synchronous bursts,0.8422415384401357,0.8114512503745768,11.907,1.0,1.0,1.0,Synchronous bursts,Same initial state
+44,2.85,440.0,0.025,B,10000.0,Synchronous bursts,0.8412236638885213,0.8069990932514405,11.956,1.0,1.0,1.0,Synchronous bursts,Same initial state
+44,2.85,440.0,0.025,B,15000.0,Synchronous bursts,0.8458553851218036,0.8121740662879298,12.001,1.0,1.0,1.0,Synchronous bursts,Same initial state
+44,2.85,440.0,0.025,B,18500.0,Synchronous bursts,0.8372210137059396,0.729312400055645,11.408,1.0,1.0,1.0,Synchronous bursts,Same initial state
+44,2.85,440.0,0.025,A,1000.0,Asynchronous spiking,0.11938623227063859,0.033256399516405986,11.674,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+44,2.85,440.0,0.025,A,5000.0,Asynchronous spiking,0.09318878960733663,0.035325304847360475,11.728,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+44,2.85,440.0,0.025,A,10000.0,Asynchronous spiking,0.12138056204637922,0.028636224142821198,11.668,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+44,2.85,440.0,0.025,A,15000.0,Asynchronous spiking,0.16237358711137728,0.030800451057234668,11.747,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+44,2.85,440.0,0.025,A,18500.0,Asynchronous spiking,0.06725348341608027,0.02262709674657309,11.649,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+44,2.85,440.0,0.025,B,1000.0,Synchronous bursts,0.08413248801546463,0.024151360658161192,11.748,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+44,2.85,440.0,0.025,B,5000.0,Synchronous bursts,0.13467046084252013,0.029911344563514745,11.801,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+44,2.85,440.0,0.025,B,10000.0,Synchronous bursts,0.10257456362563805,0.03377978046825512,11.661,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+44,2.85,440.0,0.025,B,15000.0,Synchronous bursts,0.20254877483170056,0.025079863292812015,11.568,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+44,2.85,440.0,0.025,B,18500.0,Synchronous bursts,0.12045434671159291,0.021616247401091263,11.71,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+45,2.9,440.0,0.05,A,1000.0,Asynchronous spiking,0.1304344268369347,0.026186283056811404,11.733,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+45,2.9,440.0,0.05,A,5000.0,Asynchronous spiking,0.5434190249351633,0.32673968610068255,11.803,1.0,1.0,1.0,Intermediate,Same initial state
+45,2.9,440.0,0.05,A,10000.0,Asynchronous spiking,0.6115274834987815,0.37472553976448425,11.82,1.0,1.0,1.0,Intermediate,Same initial state
+45,2.9,440.0,0.05,A,15000.0,Asynchronous spiking,0.4897609874409744,0.2882823399263854,11.793,1.0,1.0,1.0,Intermediate,Same initial state
+45,2.9,440.0,0.05,A,18500.0,Asynchronous spiking,0.4729988134303681,0.2661075776326757,11.656,1.0,1.0,1.0,Intermediate,Same initial state
+45,2.9,440.0,0.05,B,1000.0,Synchronous bursts,0.8156334883125177,0.7757204776704494,11.928,1.0,1.0,1.0,Synchronous bursts,Same initial state
+45,2.9,440.0,0.05,B,5000.0,Synchronous bursts,0.7542741150938178,0.7221110355628264,11.828,1.0,1.0,1.0,Synchronous bursts,Same initial state
+45,2.9,440.0,0.05,B,10000.0,Synchronous bursts,0.8215481679461163,0.7914686201736703,11.936,1.0,1.0,1.0,Synchronous bursts,Same initial state
+45,2.9,440.0,0.05,B,15000.0,Synchronous bursts,0.8198741354014188,0.7817610135217089,11.925,1.0,1.0,1.0,Synchronous bursts,Same initial state
+45,2.9,440.0,0.05,B,18500.0,Synchronous bursts,0.8065867013974909,0.7434205789847018,11.698,1.0,1.0,1.0,Synchronous bursts,Same initial state
+45,2.9,440.0,0.05,A,1000.0,Asynchronous spiking,0.49521426323156686,0.2953889989538276,11.83,1.0,1.0,1.0,Intermediate,Independent preparation
+45,2.9,440.0,0.05,A,5000.0,Asynchronous spiking,0.5888875420510923,0.34760618019935036,11.571,1.0,1.0,1.0,Intermediate,Independent preparation
+45,2.9,440.0,0.05,A,10000.0,Asynchronous spiking,0.6022364149171395,0.35749789040839264,11.304,1.0,1.0,1.0,Intermediate,Independent preparation
+45,2.9,440.0,0.05,A,15000.0,Asynchronous spiking,0.5511004153266074,0.32463309218837344,11.7,1.0,1.0,1.0,Intermediate,Independent preparation
+45,2.9,440.0,0.05,A,18500.0,Asynchronous spiking,0.12683809125290624,0.04511584199855854,11.635,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+45,2.9,440.0,0.05,B,1000.0,Synchronous bursts,0.8240767449292105,0.7994020167208966,11.948,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+45,2.9,440.0,0.05,B,5000.0,Synchronous bursts,0.8150751899048535,0.7816977434002169,11.91,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+45,2.9,440.0,0.05,B,10000.0,Synchronous bursts,0.8147512229678131,0.7877339617219857,11.921,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+45,2.9,440.0,0.05,B,15000.0,Synchronous bursts,0.5821071755991567,0.3638700369522577,11.944,1.0,1.0,1.0,Intermediate,Independent preparation
+45,2.9,440.0,0.05,B,18500.0,Synchronous bursts,0.5612805004567281,0.31547193823964087,11.491,1.0,1.0,1.0,Intermediate,Independent preparation
+45,2.9,440.0,0.025,A,1000.0,Asynchronous spiking,0.1358808438812455,0.02734706411928457,11.74,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+45,2.9,440.0,0.025,A,5000.0,Asynchronous spiking,0.13694155981150255,0.061181636284664935,11.627,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+45,2.9,440.0,0.025,A,10000.0,Asynchronous spiking,0.6250856457305959,0.3749065380679641,11.599,1.0,1.0,1.0,Intermediate,Same initial state
+45,2.9,440.0,0.025,A,15000.0,Asynchronous spiking,0.6369057256418093,0.3838431467692801,11.634,1.0,1.0,1.0,Intermediate,Same initial state
+45,2.9,440.0,0.025,A,18500.0,Asynchronous spiking,0.5948621127289963,0.37191416048732545,11.971,1.0,1.0,1.0,Intermediate,Same initial state
+45,2.9,440.0,0.025,B,1000.0,Synchronous bursts,0.8177841203381823,0.7786212765285667,11.925,1.0,1.0,1.0,Synchronous bursts,Same initial state
+45,2.9,440.0,0.025,B,5000.0,Synchronous bursts,0.8064517913418598,0.7757090377411847,11.926,1.0,1.0,1.0,Synchronous bursts,Same initial state
+45,2.9,440.0,0.025,B,10000.0,Synchronous bursts,0.8301934230105575,0.7988342439112581,11.913,1.0,1.0,1.0,Synchronous bursts,Same initial state
+45,2.9,440.0,0.025,B,15000.0,Synchronous bursts,0.8056640282320167,0.7480712406734549,11.802,1.0,1.0,1.0,Synchronous bursts,Same initial state
+45,2.9,440.0,0.025,B,18500.0,Synchronous bursts,0.8152628677396592,0.7412165405735253,11.485,1.0,1.0,1.0,Synchronous bursts,Same initial state
+45,2.9,440.0,0.025,A,1000.0,Asynchronous spiking,0.29457165001200214,0.1452091054520725,11.927,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+45,2.9,440.0,0.025,A,5000.0,Asynchronous spiking,0.18902732898299782,0.08051413319478515,11.788,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+45,2.9,440.0,0.025,A,10000.0,Asynchronous spiking,0.5195541102796358,0.3118700514014544,11.801,1.0,1.0,1.0,Intermediate,Independent preparation
+45,2.9,440.0,0.025,A,15000.0,Asynchronous spiking,0.5852363987060193,0.3629446426805696,11.964,1.0,1.0,1.0,Intermediate,Independent preparation
+45,2.9,440.0,0.025,A,18500.0,Asynchronous spiking,0.593410607341256,0.3432691058633211,11.369,1.0,1.0,1.0,Intermediate,Independent preparation
+45,2.9,440.0,0.025,B,1000.0,Synchronous bursts,0.8061741912967098,0.7713695880582738,11.898,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+45,2.9,440.0,0.025,B,5000.0,Synchronous bursts,0.7921332020434656,0.7539665406087043,11.887,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+45,2.9,440.0,0.025,B,10000.0,Synchronous bursts,0.8198030019228103,0.7911251642651087,11.941,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+45,2.9,440.0,0.025,B,15000.0,Synchronous bursts,0.8209073698981215,0.7764381511083631,11.762,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+45,2.9,440.0,0.025,B,18500.0,Synchronous bursts,0.8246964105585222,0.7102290385543019,11.492,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+45,2.93,440.0,0.025,A,1000.0,Asynchronous spiking,0.2153642223470869,0.040960375002778424,11.576,1.0,1.0,1.0,Asynchronous spiking,Nearby retuned point
+45,2.93,440.0,0.025,A,5000.0,Asynchronous spiking,0.10139776916602958,0.03872745999366801,11.776,1.0,1.0,1.0,Asynchronous spiking,Nearby retuned point
+45,2.93,440.0,0.025,A,10000.0,Asynchronous spiking,0.18749352817126458,0.06612830992523495,11.724,1.0,1.0,1.0,Asynchronous spiking,Nearby retuned point
+45,2.93,440.0,0.025,A,15000.0,Asynchronous spiking,0.17875961257022963,0.051798349099317055,11.672,1.0,1.0,1.0,Asynchronous spiking,Nearby retuned point
+45,2.93,440.0,0.025,A,18500.0,Asynchronous spiking,0.18601809933295133,0.06577230244538157,11.572,1.0,1.0,1.0,Asynchronous spiking,Nearby retuned point
+45,2.93,440.0,0.025,B,1000.0,Synchronous bursts,0.5559072956960682,0.4985121391,12.19,1.0,1.0,1.0,Intermediate,Nearby retuned point
+45,2.93,440.0,0.025,B,5000.0,Synchronous bursts,0.5632195461988317,0.3236502142960047,11.589,1.0,1.0,1.0,Intermediate,Nearby retuned point
+45,2.93,440.0,0.025,B,10000.0,Synchronous bursts,0.5318878632160096,0.31432530338972847,11.755,1.0,1.0,1.0,Intermediate,Nearby retuned point
+45,2.93,440.0,0.025,B,15000.0,Synchronous bursts,0.26960385950304117,0.1209035981718334,11.829,1.0,1.0,1.0,Asynchronous spiking,Nearby retuned point
+45,2.93,440.0,0.025,B,18500.0,Synchronous bursts,0.10371003477678815,0.049098963141632083,11.665,1.0,1.0,1.0,Asynchronous spiking,Nearby retuned point
+46,2.76,440.0,0.05,A,1000.0,Asynchronous spiking,0.11411621305421184,0.037205427281892224,11.709,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+46,2.76,440.0,0.05,A,5000.0,Asynchronous spiking,0.135216113253481,0.022364869290393725,11.644,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+46,2.76,440.0,0.05,A,10000.0,Asynchronous spiking,0.18317084035790235,0.02715478827567199,11.776,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+46,2.76,440.0,0.05,A,15000.0,Asynchronous spiking,0.11334898027444576,0.027573611124688473,11.791,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+46,2.76,440.0,0.05,A,18500.0,Asynchronous spiking,0.12011107127381598,0.028798426736794003,11.769,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+46,2.76,440.0,0.05,B,1000.0,Synchronous bursts,0.8716962578240323,0.8450678418533729,12.026,1.0,1.0,1.0,Synchronous bursts,Same initial state
+46,2.76,440.0,0.05,B,5000.0,Synchronous bursts,0.870185219578801,0.8048540121206563,11.543,1.0,1.0,1.0,Synchronous bursts,Same initial state
+46,2.76,440.0,0.05,B,10000.0,Synchronous bursts,0.8742746420436112,0.8410841048703621,12.017,1.0,1.0,1.0,Synchronous bursts,Same initial state
+46,2.76,440.0,0.05,B,15000.0,Synchronous bursts,0.8771808897466536,0.812556663104749,11.456,1.0,1.0,1.0,Synchronous bursts,Same initial state
+46,2.76,440.0,0.05,B,18500.0,Synchronous bursts,0.8676447800213692,0.8350120235905807,12.016,1.0,1.0,1.0,Synchronous bursts,Same initial state
+46,2.76,440.0,0.05,A,1000.0,Asynchronous spiking,0.5562170347183347,0.32060531026059613,11.465,1.0,1.0,1.0,Intermediate,Independent preparation
+46,2.76,440.0,0.05,A,5000.0,Asynchronous spiking,0.6489220937954765,0.405707162465768,11.98,1.0,1.0,1.0,Intermediate,Independent preparation
+46,2.76,440.0,0.05,A,10000.0,Asynchronous spiking,0.5835090323935452,0.36026630221844574,11.919,1.0,1.0,1.0,Intermediate,Independent preparation
+46,2.76,440.0,0.05,A,15000.0,Asynchronous spiking,0.6200397123132265,0.38862418851739994,11.968,1.0,1.0,1.0,Intermediate,Independent preparation
+46,2.76,440.0,0.05,A,18500.0,Asynchronous spiking,0.2966978667619562,0.11652055863404098,11.659,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+46,2.76,440.0,0.05,B,1000.0,Synchronous bursts,0.8785950651008895,0.8082660664176725,10.95,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+46,2.76,440.0,0.05,B,5000.0,Synchronous bursts,0.8729519823887582,0.8535775727420466,12.092,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+46,2.76,440.0,0.05,B,10000.0,Synchronous bursts,0.8778144510766549,0.7892365829052581,11.375,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+46,2.76,440.0,0.05,B,15000.0,Synchronous bursts,0.8722064139708974,0.8455994581925075,12.053,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+46,2.76,440.0,0.05,B,18500.0,Synchronous bursts,0.8725376118780704,0.8424211822472277,12.01,1.0,1.0,1.0,Synchronous bursts,Independent preparation
+46,2.79,440.0,0.05,A,1000.0,Asynchronous spiking,0.14779800024476938,0.027258556591488826,11.772,1.0,1.0,1.0,Asynchronous spiking,Nearby retuned point
+46,2.79,440.0,0.05,A,5000.0,Asynchronous spiking,0.11953957843911381,0.030152114970651882,11.705,1.0,1.0,1.0,Asynchronous spiking,Nearby retuned point
+46,2.79,440.0,0.05,A,10000.0,Asynchronous spiking,0.17826192683917544,0.03497969799447926,11.669,1.0,1.0,1.0,Asynchronous spiking,Nearby retuned point
+46,2.79,440.0,0.05,A,15000.0,Asynchronous spiking,0.08252277641784075,0.03261261297203869,11.638,1.0,1.0,1.0,Asynchronous spiking,Nearby retuned point
+46,2.79,440.0,0.05,A,18500.0,Asynchronous spiking,0.20752440144199533,0.040342343157360676,11.785,1.0,1.0,1.0,Asynchronous spiking,Nearby retuned point
+46,2.79,440.0,0.05,B,1000.0,Synchronous bursts,0.8470398652527134,0.8161479344712962,11.981,1.0,1.0,1.0,Synchronous bursts,Nearby retuned point
+46,2.79,440.0,0.05,B,5000.0,Synchronous bursts,0.8665599041072185,0.832057172940429,11.919,1.0,1.0,1.0,Synchronous bursts,Nearby retuned point
+46,2.79,440.0,0.05,B,10000.0,Synchronous bursts,0.8600400050173349,0.8332105769930379,12.004,1.0,1.0,1.0,Synchronous bursts,Nearby retuned point
+46,2.79,440.0,0.05,B,15000.0,Synchronous bursts,0.8490691658039766,0.7537552579471872,11.373,1.0,1.0,1.0,Synchronous bursts,Nearby retuned point
+46,2.79,440.0,0.05,B,18500.0,Synchronous bursts,0.8424911104870958,0.8186295036517652,11.997,1.0,1.0,1.0,Synchronous bursts,Nearby retuned point
+46,2.76,440.0,0.025,A,1000.0,Asynchronous spiking,0.11472392076805991,0.03855833046066195,11.707,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+46,2.76,440.0,0.025,A,5000.0,Asynchronous spiking,0.15223700351659517,0.04269972444430677,11.585,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+46,2.76,440.0,0.025,A,10000.0,Asynchronous spiking,0.10741253242008307,0.04340785615134065,11.826,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+46,2.76,440.0,0.025,A,15000.0,Asynchronous spiking,0.201975182950273,0.024042086985219372,11.838,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+46,2.76,440.0,0.025,A,18500.0,Asynchronous spiking,0.1236528578529085,0.03724553693756949,11.754,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+46,2.76,440.0,0.025,B,1000.0,Synchronous bursts,0.8724092797683255,0.847430704754372,12.036,1.0,1.0,1.0,Synchronous bursts,Same initial state
+46,2.76,440.0,0.025,B,5000.0,Synchronous bursts,0.8709549270176684,0.8033549739334317,11.478,1.0,1.0,1.0,Synchronous bursts,Same initial state
+46,2.76,440.0,0.025,B,10000.0,Synchronous bursts,0.8665617751506377,0.8308284434426517,11.986,1.0,1.0,1.0,Synchronous bursts,Same initial state
+46,2.76,440.0,0.025,B,15000.0,Synchronous bursts,0.8790500349864265,0.834308688302791,11.713,1.0,1.0,1.0,Synchronous bursts,Same initial state
+46,2.76,440.0,0.025,B,18500.0,Synchronous bursts,0.8634520410412612,0.8251274435651662,11.976,1.0,1.0,1.0,Synchronous bursts,Same initial state
+46,2.76,440.0,0.025,A,1000.0,Asynchronous spiking,0.6069196678678105,0.3783040245252123,11.987,1.0,1.0,1.0,Intermediate,Independent preparation
+46,2.76,440.0,0.025,A,5000.0,Asynchronous spiking,0.6237043960573821,0.38798039615003144,11.942,1.0,1.0,1.0,Intermediate,Independent preparation
+46,2.76,440.0,0.025,A,10000.0,Asynchronous spiking,0.6537855856955482,0.3982429355508651,11.242,1.0,1.0,1.0,Synchronous spiking,Independent preparation
+46,2.76,440.0,0.025,A,15000.0,Asynchronous spiking,0.6587885103283487,0.3989808001117144,11.156,1.0,1.0,1.0,Synchronous spiking,Independent preparation
+46,2.76,440.0,0.025,A,18500.0,Asynchronous spiking,0.569712852830435,0.3500714400409565,11.926,1.0,1.0,1.0,Intermediate,Independent preparation
+46,2.76,440.0,0.025,B,1000.0,Synchronous bursts,0.6439997390994046,0.384507983509219,11.268,1.0,1.0,1.0,Intermediate,Independent preparation
+46,2.76,440.0,0.025,B,5000.0,Synchronous bursts,0.6721407027595752,0.40952785729324864,11.763,1.0,1.0,1.0,Synchronous spiking,Independent preparation
+46,2.76,440.0,0.025,B,10000.0,Synchronous bursts,0.6147660940974622,0.36460753737427426,11.695,1.0,1.0,1.0,Intermediate,Independent preparation
+46,2.76,440.0,0.025,B,15000.0,Synchronous bursts,0.6204959370740559,0.3796373682486383,11.83,1.0,1.0,1.0,Intermediate,Independent preparation
+46,2.76,440.0,0.025,B,18500.0,Synchronous bursts,0.5647347264302476,0.339409054231699,11.788,1.0,1.0,1.0,Intermediate,Independent preparation
+47,3.01,460.0,0.05,A,1000.0,Asynchronous spiking,0.13597037191647274,0.030594428127372855,12.483,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+47,3.01,460.0,0.05,A,5000.0,Asynchronous spiking,0.09682256018000537,0.03822171929397581,12.667,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+47,3.01,460.0,0.05,A,10000.0,Asynchronous spiking,0.19508300422320343,0.10832616838559175,12.768,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+47,3.01,460.0,0.05,A,15000.0,Asynchronous spiking,0.16731165266951478,0.03994861641594285,12.533,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+47,3.01,460.0,0.05,A,18500.0,Asynchronous spiking,0.16964501631443307,0.03328207461847487,12.727,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+47,3.01,460.0,0.05,B,1000.0,Synchronous bursts,0.8199303308984766,0.7777512746234462,13.727,1.0,1.0,1.0,Synchronous bursts,Same initial state
+47,3.01,460.0,0.05,B,5000.0,Synchronous bursts,0.8363622786222593,0.797781667676229,12.077,1.0,1.0,1.0,Synchronous bursts,Same initial state
+47,3.01,460.0,0.05,B,10000.0,Synchronous bursts,0.8014632271585819,0.7636282267554961,13.789,1.0,1.0,1.0,Synchronous bursts,Same initial state
+47,3.01,460.0,0.05,B,15000.0,Synchronous bursts,0.8231341252155129,0.7691389721119588,13.345,1.0,1.0,1.0,Synchronous bursts,Same initial state
+47,3.01,460.0,0.05,B,18500.0,Synchronous bursts,0.8131322566896092,0.7514296004052691,13.116,1.0,1.0,1.0,Synchronous bursts,Same initial state
+47,3.01,460.0,0.05,A,1000.0,Asynchronous spiking,0.08858585252330345,0.027010493658685214,12.6,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.05,A,5000.0,Asynchronous spiking,0.13901400971388098,0.02917068256821752,12.631,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.05,A,10000.0,Asynchronous spiking,0.05173962214155486,0.030106523324285202,12.596,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.05,A,15000.0,Asynchronous spiking,0.10332477758631234,0.027045660871361843,12.622,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.05,A,18500.0,Asynchronous spiking,0.1403578550062602,0.03288299140959945,12.651,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.05,B,1000.0,Synchronous bursts,0.10678729018743788,0.03251908762292208,12.609,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.05,B,5000.0,Synchronous bursts,0.13361775955393226,0.037432415648041145,12.636,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.05,B,10000.0,Synchronous bursts,0.17486506004987634,0.031757940192037974,12.686,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.05,B,15000.0,Synchronous bursts,0.16955139966748445,0.06999374996987802,12.674,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.05,B,18500.0,Synchronous bursts,0.15525600872711914,0.08579447494794305,12.661,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.025,A,1000.0,Asynchronous spiking,0.1365896170567046,0.03146800804920117,12.482,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+47,3.01,460.0,0.025,A,5000.0,Asynchronous spiking,0.25591984899771264,0.10866591033489523,12.496,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+47,3.01,460.0,0.025,A,10000.0,Asynchronous spiking,0.11517030679364483,0.040375844125147234,12.656,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+47,3.01,460.0,0.025,A,15000.0,Asynchronous spiking,0.07416231796544573,0.029137894226954435,12.599,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+47,3.01,460.0,0.025,A,18500.0,Asynchronous spiking,0.14850238939115015,0.06149656906066312,12.665,1.0,1.0,1.0,Asynchronous spiking,Same initial state
+47,3.01,460.0,0.025,B,1000.0,Synchronous bursts,0.8199075594921841,0.7781807801441418,13.759,1.0,1.0,1.0,Synchronous bursts,Same initial state
+47,3.01,460.0,0.025,B,5000.0,Synchronous bursts,0.8262292107258549,0.7906658351940833,12.078,1.0,1.0,1.0,Synchronous bursts,Same initial state
+47,3.01,460.0,0.025,B,10000.0,Synchronous bursts,0.8196132483130308,0.786004887258558,13.862,1.0,1.0,1.0,Synchronous bursts,Same initial state
+47,3.01,460.0,0.025,B,15000.0,Synchronous bursts,0.8314003949707994,0.7427157251943278,13.046,1.0,1.0,1.0,Synchronous bursts,Same initial state
+47,3.01,460.0,0.025,B,18500.0,Synchronous bursts,0.8206881978928021,0.7883163809976801,13.864,1.0,1.0,1.0,Synchronous bursts,Same initial state
+47,3.01,460.0,0.025,A,1000.0,Asynchronous spiking,0.22101669338230645,0.1256138920852153,12.838,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.025,A,5000.0,Asynchronous spiking,0.08186186880981694,0.023670309831399748,12.692,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.025,A,10000.0,Asynchronous spiking,0.24933937094743883,0.06468350431739213,12.651,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.025,A,15000.0,Asynchronous spiking,0.09089759716597864,0.04130207353485849,12.567,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.025,A,18500.0,Asynchronous spiking,0.1909990410612908,0.03908058592194579,12.512,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.025,B,1000.0,Synchronous bursts,0.1261833585837095,0.024681082065886834,12.65,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.025,B,5000.0,Synchronous bursts,0.06443318462472451,0.028117419384089636,12.697,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.025,B,10000.0,Synchronous bursts,0.18681634266854405,0.09783971485635391,12.689,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.025,B,15000.0,Synchronous bursts,0.2080206857540745,0.11347010467968657,12.838,1.0,1.0,1.0,Asynchronous spiking,Independent preparation
+47,3.01,460.0,0.025,B,18500.0,Synchronous bursts,0.11612345622960497,0.05517160946843002,12.602,1.0,1.0,1.0,Asynchronous spiking,Independent preparation

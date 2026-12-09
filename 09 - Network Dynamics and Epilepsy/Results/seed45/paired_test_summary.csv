@@ -1,0 +1,6 @@
+policy,n,switches,fraction,charge_nC,mean_R
+Dose-matched fixed,8,6,0.75,5.1,0.322170335374506
+Fixed high dose,8,0,0.0,100.0,0.8097909974846375
+Low-dose fixed,8,0,0.0,2.5,0.5919078326900297
+Phase feedback,8,5,0.625,5.1,0.305442425504178
+Sham,8,0,0.0,0.0,0.7764873215343541

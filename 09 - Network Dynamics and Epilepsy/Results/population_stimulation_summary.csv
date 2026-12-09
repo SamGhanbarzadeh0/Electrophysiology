@@ -1,0 +1,13 @@
+split,target,amplitude_pA,attempted,eligible,switches,switch_fraction
+Evaluation,Excitatory,-100.0,9,9,1,0.1111111111111111
+Evaluation,Excitatory,100.0,9,9,2,0.2222222222222222
+Evaluation,Inhibitory,-100.0,9,9,2,0.2222222222222222
+Evaluation,Inhibitory,100.0,9,9,0,0.0
+Evaluation,Mixed,-100.0,9,9,0,0.0
+Evaluation,Mixed,100.0,9,9,1,0.1111111111111111
+Selection,Excitatory,-100.0,3,3,1,0.3333333333333333
+Selection,Excitatory,100.0,3,3,3,1.0
+Selection,Inhibitory,-100.0,3,3,2,0.6666666666666666
+Selection,Inhibitory,100.0,3,3,2,0.6666666666666666
+Selection,Mixed,-100.0,3,3,1,0.3333333333333333
+Selection,Mixed,100.0,3,3,3,1.0

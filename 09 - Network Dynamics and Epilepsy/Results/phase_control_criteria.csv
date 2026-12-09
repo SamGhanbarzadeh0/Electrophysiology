@@ -1,0 +1,7 @@
+criterion,observed,target,met,status,role
+Other graphs with verified AS/SB at primary dt,3.0,5.0,False,Not met,Coverage or recovery target
+Other graphs with sham-eligible tests,3.0,5.0,False,Not met,Coverage or recovery target
+Other-graph rate-qualified feedback recovery,0.6666666666666666,0.8,False,Not met,Coverage or recovery target
+Other-graph recovery advantage vs dose-matched fixed,0.3333333333333333,0.1,True,Met,Coverage or recovery target
+Other-graph recovery difference vs high-dose fixed,0.6666666666666666,0.0,True,Met,Descriptive dose reference
+Other-graph charge saving vs high-dose fixed,0.95,0.3,True,Met,Descriptive dose reference

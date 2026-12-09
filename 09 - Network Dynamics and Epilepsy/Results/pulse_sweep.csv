@@ -1,0 +1,136 @@
+mode,g_ratio,amplitude_pA,duration_ms,fraction,pulse_start_ms,target_seed,dt_ms,total_ms,post_start_ms,post_end_ms,R,CV,rate_Hz,active_fraction,CV_coverage,phase_coverage,regime,late_window_switch,finite,sham_regime,sham_preserved,controlled_switch,reused_sham
+Induction,2.76,50.0,100.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.1663251578225661,0.0233430672083501,11.707,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,100.0,100.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.10416625097260392,0.03018102200861061,11.704,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,150.0,100.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.16003475711097026,0.02715741357344066,11.639,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,200.0,100.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.19345271048278964,0.037311820476386835,11.613,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,50.0,100.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.5781720297949802,0.3608313901840841,11.939,1.0,1.0,1.0,Intermediate,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,100.0,100.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.22501810441721534,0.11389187589657801,11.597,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,150.0,100.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.38694050094366284,0.19778136348042802,11.559,1.0,1.0,1.0,Intermediate,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,200.0,100.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.363608897005329,0.215996441898963,11.693,1.0,1.0,1.0,Intermediate,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,50.0,100.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.09245881553432786,0.0217888057096307,11.732,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,100.0,100.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.12289073769209305,0.04517708098898923,11.806,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,150.0,100.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8765967874486209,0.8624184433138805,12.058,1.0,1.0,1.0,Synchronous bursts,True,True,Asynchronous spiking,True,True,False
+Induction,2.76,200.0,100.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8742294406116659,0.859465848991619,12.059,1.0,1.0,1.0,Synchronous bursts,True,True,Asynchronous spiking,True,True,False
+Induction,2.76,50.0,500.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.20903582363940607,0.021385404838356072,11.66,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,100.0,500.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.23190065087620954,0.06481593013878725,11.556,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,150.0,500.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.141969882531762,0.019689147725994886,11.667,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,200.0,500.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.14984504715756158,0.024127918922245754,11.647,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,50.0,500.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.18528174369617187,0.05289917130199846,11.713,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,100.0,500.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.53157565560994,0.3085818480329017,11.513,1.0,1.0,1.0,Intermediate,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,150.0,500.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.6181581839637077,0.3784111980635911,11.845,1.0,1.0,1.0,Intermediate,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,200.0,500.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.49513437846518116,0.2890203575844471,11.49,1.0,1.0,1.0,Intermediate,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,50.0,500.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.09055400329418592,0.03037620743382623,11.67,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,100.0,500.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8573012700481196,0.7621634084701762,11.182,1.0,1.0,1.0,Synchronous bursts,True,True,Asynchronous spiking,True,True,False
+Induction,2.76,150.0,500.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8585315148173258,0.844334434531739,12.047,1.0,1.0,1.0,Synchronous bursts,True,True,Asynchronous spiking,True,True,False
+Induction,2.76,200.0,500.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8626920626018496,0.8440476081422125,12.036,1.0,1.0,1.0,Synchronous bursts,True,True,Asynchronous spiking,True,True,False
+Induction,2.76,50.0,1000.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.20802597244075996,0.07646092084325426,11.738,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,100.0,1000.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.23856141841078252,0.0428355080683112,11.634,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,150.0,1000.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.24757762866048807,0.028742718397028782,11.65,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,200.0,1000.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.13048285487258507,0.033076822360532,11.744,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,50.0,1000.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.20010570604980554,0.05605368243909075,11.712,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,100.0,1000.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.6212538218322647,0.38524344276808054,11.935,1.0,1.0,1.0,Intermediate,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,150.0,1000.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.5569791094698298,0.3384881818103933,11.858,1.0,1.0,1.0,Intermediate,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,200.0,1000.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.5426572632906886,0.31474093736719755,11.42,1.0,1.0,1.0,Intermediate,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,50.0,1000.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.57161364979211,0.34489515799157205,11.808,1.0,1.0,1.0,Intermediate,False,True,Asynchronous spiking,True,False,False
+Induction,2.76,100.0,1000.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8628337946234101,0.7851416592387988,10.878,1.0,1.0,1.0,Synchronous bursts,True,True,Asynchronous spiking,True,True,False
+Induction,2.76,150.0,1000.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8749230440513446,0.8522601852543693,12.048,1.0,1.0,1.0,Synchronous bursts,True,True,Asynchronous spiking,True,True,False
+Induction,2.76,200.0,1000.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8798230291997211,0.8617816861854153,12.068,1.0,1.0,1.0,Synchronous bursts,True,True,Asynchronous spiking,True,True,False
+Suppression,2.76,-200.0,500.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.5194070328322836,0.3365019602381139,11.081,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-150.0,500.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.8396325770556863,0.7540167604678675,11.062,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-100.0,500.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.7891409546745055,0.6832583694670948,11.764,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-50.0,500.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.8479228813676893,0.7726705273675825,11.276,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,50.0,500.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.8386462188142494,0.7303348352681708,11.438,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,100.0,500.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.510790402940584,0.3118832661756969,11.862,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,150.0,500.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.3151927013869721,0.17473914194867063,11.601,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,200.0,500.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.5999963762692666,0.37129758123477513,11.95,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-200.0,500.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.5344583258086048,0.39221924815437625,12.474,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-150.0,500.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.3464870247446423,0.19153342423483485,12.015,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,-100.0,500.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.5574319911325343,0.3370650646269329,11.833,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-50.0,500.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.33377872572843315,0.176460553484031,11.573,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,50.0,500.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.13747667318438228,0.05093410722840219,11.686,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,100.0,500.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.153387269736628,0.03375015545836262,11.721,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,150.0,500.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.4961088544259629,0.3009320568647459,11.827,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,200.0,500.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.18472528260399346,0.05325037090293836,11.745,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,-200.0,500.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.8542461510602659,0.8363693566690718,12.034,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-150.0,500.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.11173688109224149,0.05243299409055335,11.817,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,-100.0,500.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.6488818820361497,0.3890586124916957,11.611,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-50.0,500.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.35225259876551407,0.18207733248289057,11.497,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,50.0,500.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.20746803383794726,0.07738433278299485,11.581,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,100.0,500.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.19916594475251917,0.07434531479434456,11.804,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,150.0,500.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.6207073174107246,0.3617768198981313,11.615,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,200.0,500.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.1292563606361164,0.021834387633084252,11.786,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,-200.0,500.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.8425144894880634,0.817208223535978,12.01,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-150.0,500.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.4497071705275609,0.23354409482304814,11.86,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-100.0,500.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.5991043498579146,0.35266567556226264,11.722,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-50.0,500.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.4233758326800473,0.22937073631542831,11.582,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,50.0,500.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.5350996041110794,0.3206630210638819,11.816,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,100.0,500.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.07223447725924365,0.025430128923026162,11.763,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,150.0,500.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.471748533382049,0.25684525188205415,11.71,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,200.0,500.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.5750075569106428,0.35248171047686333,11.788,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-200.0,500.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.5490341799521705,0.32440048586691433,11.469,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-150.0,500.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.3464402518554164,0.1699259445393374,11.579,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,-100.0,500.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.5860030358683574,0.3582446108985168,11.885,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-50.0,500.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.35872475648992297,0.19640917779851352,11.667,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,50.0,500.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.20713523055359567,0.1006862484420593,11.626,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,100.0,500.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8724067080563184,0.8537483689741057,12.016,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,150.0,500.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.5163541101222774,0.4474041403314006,11.762,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,200.0,500.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8528512476922332,0.829422823116953,12.004,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-200.0,1000.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.4229032906976986,0.23540440634452223,11.646,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-150.0,1000.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.8245331924404284,0.7328975294599058,11.184,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-100.0,1000.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.7531524585904912,0.6495153023622217,12.015,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-50.0,1000.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.8259250141722662,0.7378211062862218,11.152,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,50.0,1000.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.48355456424569754,0.32252632071716925,11.1,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,100.0,1000.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.6178937258783511,0.39101112389129444,12.033,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,150.0,1000.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.522675806568743,0.3098675788935091,11.845,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,200.0,1000.0,0.1,300.0,120,0.1,3500.0,2300.0,3300.0,0.5928095600464597,0.3443513829084758,11.376,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-200.0,1000.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.4833898668269164,0.28715194534059174,11.743,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-150.0,1000.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.41604397210973465,0.23632464587558089,11.728,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-100.0,1000.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.4023035967165303,0.23425330656050286,11.972,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-50.0,1000.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.5816615053337728,0.35738600520687763,11.939,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,50.0,1000.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.43276647446594874,0.24165869958130498,11.667,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,100.0,1000.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.4402156001900487,0.24637392613069334,11.926,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,150.0,1000.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.1343477910144482,0.06159999221683859,11.843,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,200.0,1000.0,0.3,300.0,120,0.1,3500.0,2300.0,3300.0,0.256877012229986,0.12649756104112078,11.568,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,-200.0,1000.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.6598363637049041,0.4058145544313931,11.821,1.0,1.0,1.0,Synchronous spiking,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-150.0,1000.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.45114111395406803,0.2590949947504183,11.766,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-100.0,1000.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.5098107089971203,0.30534591101655106,11.802,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-50.0,1000.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.5681857150408144,0.3487393202564319,11.899,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,50.0,1000.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.49118166516529177,0.2706339335200768,11.827,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,100.0,1000.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.26758028770941583,0.13553666717217885,11.768,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,150.0,1000.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.5228726445229038,0.3097279905410241,11.826,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,200.0,1000.0,0.5,300.0,120,0.1,3500.0,2300.0,3300.0,0.5877465445695598,0.3436924330724175,11.656,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-200.0,1000.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.6185143273051292,0.37828494670207186,11.392,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-150.0,1000.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.5291947359401104,0.32389857916000026,11.909,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-100.0,1000.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.4673730662186258,0.26498841347617363,11.704,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-50.0,1000.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.2874900303263659,0.13872088476894318,11.523,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,50.0,1000.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.6200616629762429,0.3714800790626238,11.229,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,100.0,1000.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.19871451958519862,0.06552372167787864,11.902,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,150.0,1000.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.45096459111806375,0.24815213157380162,11.691,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,200.0,1000.0,0.75,300.0,120,0.1,3500.0,2300.0,3300.0,0.5301121926295932,0.31402222346516706,11.363,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-200.0,1000.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.3054850962086769,0.14512184410870743,11.974,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,-150.0,1000.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.4788056575351586,0.28360089900018925,11.656,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-100.0,1000.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.5137932882191274,0.30705153854249023,11.82,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,-50.0,1000.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.5485933823803442,0.3285646238780416,11.829,1.0,1.0,1.0,Intermediate,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,50.0,1000.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.295197523398387,0.13979445436820354,11.979,1.0,1.0,1.0,Asynchronous spiking,True,True,Synchronous bursts,True,True,False
+Suppression,2.76,100.0,1000.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8817902634759811,0.8036249743433496,11.096,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,150.0,1000.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8716282556577813,0.8544627855914417,12.053,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,False
+Suppression,2.76,200.0,1000.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8661816759979282,0.841986522614523,12.026,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,False
+Induction,2.76,0.0,100.0,0.1,300.0,-1,0.1,3500.0,2300.0,3300.0,0.13095731221416498,0.027845372820703478,11.711,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,True
+Induction,2.76,0.0,100.0,0.5,300.0,-1,0.1,3500.0,2300.0,3300.0,0.13095731221416498,0.027845372820703478,11.711,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,True
+Induction,2.76,0.0,100.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.13095731221416498,0.027845372820703478,11.711,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,True
+Induction,2.76,0.0,500.0,0.1,300.0,-1,0.1,3500.0,2300.0,3300.0,0.13095731221416498,0.027845372820703478,11.711,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,True
+Induction,2.76,0.0,500.0,0.5,300.0,-1,0.1,3500.0,2300.0,3300.0,0.13095731221416498,0.027845372820703478,11.711,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,True
+Induction,2.76,0.0,500.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.13095731221416498,0.027845372820703478,11.711,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,True
+Induction,2.76,0.0,1000.0,0.1,300.0,-1,0.1,3500.0,2300.0,3300.0,0.13095731221416498,0.027845372820703478,11.711,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,True
+Induction,2.76,0.0,1000.0,0.5,300.0,-1,0.1,3500.0,2300.0,3300.0,0.13095731221416498,0.027845372820703478,11.711,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,True
+Induction,2.76,0.0,1000.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.13095731221416498,0.027845372820703478,11.711,1.0,1.0,1.0,Asynchronous spiking,False,True,Asynchronous spiking,True,False,True
+Suppression,2.76,0.0,500.0,0.1,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8606771637251832,0.8296589733964526,11.965,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,True
+Suppression,2.76,0.0,500.0,0.3,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8606771637251832,0.8296589733964526,11.965,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,True
+Suppression,2.76,0.0,500.0,0.5,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8606771637251832,0.8296589733964526,11.965,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,True
+Suppression,2.76,0.0,500.0,0.75,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8606771637251832,0.8296589733964526,11.965,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,True
+Suppression,2.76,0.0,500.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8606771637251832,0.8296589733964526,11.965,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,True
+Suppression,2.76,0.0,1000.0,0.1,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8606771637251832,0.8296589733964526,11.965,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,True
+Suppression,2.76,0.0,1000.0,0.3,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8606771637251832,0.8296589733964526,11.965,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,True
+Suppression,2.76,0.0,1000.0,0.5,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8606771637251832,0.8296589733964526,11.965,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,True
+Suppression,2.76,0.0,1000.0,0.75,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8606771637251832,0.8296589733964526,11.965,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,True
+Suppression,2.76,0.0,1000.0,1.0,300.0,-1,0.1,3500.0,2300.0,3300.0,0.8606771637251832,0.8296589733964526,11.965,1.0,1.0,1.0,Synchronous bursts,False,True,Synchronous bursts,True,False,True

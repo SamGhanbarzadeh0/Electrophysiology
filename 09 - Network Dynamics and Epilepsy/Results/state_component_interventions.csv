@@ -1,0 +1,49 @@
+seed,source,component,alpha,source_preserved,destination_prepared,switch,adaptation_displacement_rms_pA,adaptation_mean_shift_pA,R,CV,rate_Hz,active_fraction,CV_coverage,phase_coverage,regime,first_regime,persistent_regime,finite
+42,A,Sham,0.0,True,True,False,0.0,0.0,0.14792372681781787,0.03097234872556563,11.63,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,A,Full state,1.0,True,True,True,35.07599611921014,25.8441964025524,0.8472216323664878,0.8261220089643677,11.972,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,A,Voltage,0.5,True,True,False,0.0,0.0,0.18545067303797544,0.04205484881799573,11.744,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,A,Voltage,1.0,True,True,False,0.0,0.0,0.19301946864685782,0.06762122395721264,11.632,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,A,Adaptation,0.5,True,True,False,17.53799805960507,12.9220982012762,0.12369504991375829,0.041465051215280574,11.726,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,A,Adaptation,1.0,True,True,True,35.07599611921014,25.8441964025524,0.8511511626855759,0.8322432290495059,11.99,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,A,Excitatory conductance,0.5,True,True,False,0.0,0.0,0.08170182492589012,0.044073543397910586,11.715,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,A,Excitatory conductance,1.0,True,True,False,0.0,0.0,0.14057732013127824,0.021887093027686606,11.654,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,A,Inhibitory conductance,0.5,True,True,False,0.0,0.0,0.1493615377290239,0.03651589913743158,11.854,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,A,Inhibitory conductance,1.0,True,True,False,0.0,0.0,0.11682764417164615,0.03520534686450791,11.771,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,A,Permuted adaptation,1.0,True,True,True,36.03956613529702,25.8441964025524,0.8596225727696651,0.8434392180152217,12.01,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,A,Mean adaptation shift,1.0,True,True,False,25.84419640255242,25.84419640255242,0.12597310371262213,0.03615778479710436,11.64,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,B,Sham,0.0,True,True,False,0.0,0.0,0.8472216323664878,0.8261220089643677,11.972,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,B,Full state,1.0,True,True,True,35.07599611921014,-25.8441964025524,0.14792372681781787,0.03097234872556563,11.63,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+42,B,Voltage,0.5,True,True,False,0.0,0.0,0.8464207484584658,0.8276025531654224,11.978,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,B,Voltage,1.0,True,True,False,0.0,0.0,0.8580753010586032,0.8398228878055379,12.027,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,B,Adaptation,0.5,True,True,False,17.53799805960507,-12.9220982012762,0.8512272791405063,0.8270875746963925,11.967,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,B,Adaptation,1.0,True,True,False,35.07599611921014,-25.8441964025524,0.5845689686938347,0.3644547071966995,11.987,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+42,B,Excitatory conductance,0.5,True,True,False,0.0,0.0,0.8373720074454721,0.8091815519240176,11.935,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,B,Excitatory conductance,1.0,True,True,False,0.0,0.0,0.8472150402785742,0.8271831197290875,11.975,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,B,Inhibitory conductance,0.5,True,True,False,0.0,0.0,0.8442735872900394,0.8193691949487345,11.95,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,B,Inhibitory conductance,1.0,True,True,False,0.0,0.0,0.8524495204325795,0.8325415849705312,11.981,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+42,B,Permuted adaptation,1.0,True,True,False,35.540193767700714,-25.8441964025524,0.5654997693797016,0.3406295434498182,11.738,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+42,B,Mean adaptation shift,1.0,True,True,False,25.8441964025524,-25.8441964025524,0.8442744229717236,0.8190235502118007,11.97,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,A,Sham,0.0,True,True,False,0.0,0.0,0.04577279258366799,0.017328718241493707,11.685,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+46,A,Full state,1.0,True,True,True,26.26771647308788,-11.35510697115087,0.8668044801383924,0.8341215470199613,11.973,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,A,Voltage,0.5,True,True,False,0.0,0.0,0.6041339194896772,0.3513153634923723,11.513,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,A,Voltage,1.0,True,True,False,0.0,0.0,0.6111174186658189,0.36754309881799224,11.59,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,A,Adaptation,0.5,True,True,False,13.13385823654394,-5.6775534855754355,0.6361725129286762,0.3818853331244844,11.404,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,A,Adaptation,1.0,True,True,False,26.26771647308788,-11.35510697115087,0.5661324685510063,0.3375714682356939,11.746,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,A,Excitatory conductance,0.5,True,True,False,0.0,0.0,0.0884427540100371,0.02397194676355334,11.692,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+46,A,Excitatory conductance,1.0,True,True,False,0.0,0.0,0.32339140260961313,0.1512850454704553,11.869,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+46,A,Inhibitory conductance,0.5,True,True,False,0.0,0.0,0.05774086006345866,0.020534243820642277,11.691,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+46,A,Inhibitory conductance,1.0,True,True,False,0.0,0.0,0.11890026888567057,0.026158242128411318,11.682,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+46,A,Permuted adaptation,1.0,True,True,False,26.884164609031725,-11.35510697115087,0.5296433050950599,0.31870394243235356,11.844,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,A,Mean adaptation shift,1.0,True,True,False,11.35510697115085,-11.355106971150851,0.15193042944948698,0.04615348957629905,11.777,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+46,B,Sham,0.0,True,True,False,0.0,0.0,0.8668044801383924,0.8341215470199613,11.973,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,B,Full state,1.0,True,True,True,26.26771647308788,11.35510697115087,0.04577279258366799,0.017328718241493707,11.685,1.0,1.0,1.0,Asynchronous spiking,Asynchronous spiking,Asynchronous spiking,True
+46,B,Voltage,0.5,True,True,False,0.0,0.0,0.8732481134064982,0.838223394998571,11.998,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,B,Voltage,1.0,True,True,False,0.0,0.0,0.6464582727928844,0.3953557346839177,11.783,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,B,Adaptation,0.5,True,True,False,13.13385823654394,5.677553485575435,0.8635928340178114,0.8359258515607391,11.998,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,B,Adaptation,1.0,True,True,False,26.26771647308788,11.35510697115087,0.6249608659661638,0.375093233626361,11.497,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,B,Excitatory conductance,0.5,True,True,False,0.0,0.0,0.8731317936284124,0.8432354482659549,12.014,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,B,Excitatory conductance,1.0,True,True,False,0.0,0.0,0.8704420048323713,0.835015364069458,11.993,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,B,Inhibitory conductance,0.5,True,True,False,0.0,0.0,0.873988746400293,0.8368447397521219,11.97,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,B,Inhibitory conductance,1.0,True,True,False,0.0,0.0,0.8720803608561747,0.8365127891851403,11.958,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
+46,B,Permuted adaptation,1.0,True,True,False,26.637109147518284,11.35510697115087,0.620161240146805,0.3810908683376838,11.902,1.0,1.0,1.0,Intermediate,Intermediate,Intermediate,True
+46,B,Mean adaptation shift,1.0,True,True,False,11.355106971150855,11.355106971150857,0.8765837118412466,0.8436517553391176,12.045,1.0,1.0,1.0,Synchronous bursts,Synchronous bursts,Synchronous bursts,True
